@@ -4,20 +4,30 @@
 
 > **真实快照结果** · 捣蛋猫 → 阿努比斯：最短 **3 代**，共 **177** 条载体路线；默认给出最推荐的一条，需要时最多展示 10 条。
 
-## 30 秒上手
+## 从源码使用
 
-需要 Node.js `>=22.12.0`。
+> [!IMPORTANT]
+> Palbreed 暂未发布到 npm registry，请从源码构建使用。下方的 `npm link` 只创建本机命令链接，不会向 npm 发布或上传任何内容。
 
-```bash
-npm install --global palbreed
-palbreed path 捣蛋猫 阿努比斯
-```
-
-也可以不全局安装，直接查询最多 10 条路线：
+需要 Git、Node.js `>=22.12.0` 和 Corepack。
 
 ```bash
-npx palbreed path cattiva anubis --limit 10
+git clone https://github.com/yearth/palbreed.git
+cd palbreed
+corepack enable
+pnpm install --frozen-lockfile
+pnpm build
+node dist/palbreed.js path 捣蛋猫 阿努比斯
 ```
+
+需要反复使用时，可以把当前源码构建结果链接为本机命令：
+
+```bash
+npm link
+palbreed path cattiva anubis --limit 10
+```
+
+不想创建全局链接时，后续示例中的 `palbreed` 均可替换为 `node dist/palbreed.js`。
 
 ## 为什么用 Palbreed
 
@@ -25,7 +35,7 @@ npx palbreed path cattiva anubis --limit 10
 - **合并辅助方**：同一步可用的辅助配种方合并在 `partnerOptions`，不会被误算成多条载体路线。
 - **确定性 Top 10**：稳定排序，默认返回最推荐的一条，`--limit` 最多展示 10 条。
 - **输入可确认**：支持中文名、英文名和稳定 ID；错字候选来自当前离线快照，CLI 会停下来要求确认，绝不静默纠正。
-- **离线快照**：安装包自带经过校验的数据；查询与状态查看不依赖网络，更新必须显式执行。
+- **离线快照**：仓库自带经过校验的数据；构建后的查询与状态查看不依赖网络，更新必须显式执行。
 - **面向人和 AI**：提供单文档 JSON v1；配套 Skill 只调用 CLI 并解释真实结果。
 
 Palbreed 规划的是词条载体在物种间转移的**路线可能性**。实际后代是否继承目标被动词条仍有随机性，路线不保证词条必然遗传。
@@ -85,7 +95,7 @@ palbreed path 捣蛋猫 阿努比斯 --limit 10 --json \
 
 ## 离线数据与安全更新
 
-安装后即可离线查看当前数据：
+构建后即可离线查看当前数据：
 
 ```bash
 palbreed data status
@@ -106,7 +116,7 @@ palbreed data update --json
 
 ## AI Skill
 
-仓库和 npm 包都包含 [`skills/palbreed`](skills/palbreed)。这个 CLI-backed Skill 把自然语言约束转换为 CLI 参数，只解释 JSON v1，不自行计算、补写或猜测路线。
+仓库包含 [`skills/palbreed`](skills/palbreed)。这个 CLI-backed Skill 把自然语言约束转换为 CLI 参数，只解释 JSON v1，不自行计算、补写或猜测路线。
 
 在仓库根目录可用兼容 [Agent Skills](https://agentskills.io/) 的管理器安装：
 
