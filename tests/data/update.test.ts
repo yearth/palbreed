@@ -21,8 +21,8 @@ import {
 } from "../../src/data/update.js";
 import { minimalSnapshot } from "../fixtures/minimal-snapshot.js";
 
-const dataDir = "/cache/palbreed";
-const targetPath = `${dataDir}/snapshot.json`;
+const dataDir = path.join(path.sep, "cache", "palbreed");
+const targetPath = path.join(dataDir, "snapshot.json");
 const snapshotUrl = "https://release.test/snapshot.json";
 
 function snapshot(overrides: Record<string, unknown> = {}): string {

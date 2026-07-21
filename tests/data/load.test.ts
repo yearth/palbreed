@@ -1,10 +1,12 @@
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { PalbreedError } from "../../src/domain/errors.js";
 import { getDataStatus, loadSnapshot } from "../../src/data/load.js";
 import { PalSnapshotSchema } from "../../src/data/schema.js";
 import { minimalSnapshot } from "../fixtures/minimal-snapshot.js";
 
-const localPath = "/cache/palbreed/snapshot.json";
+const dataDir = path.join(path.sep, "cache", "palbreed");
+const localPath = path.join(dataDir, "snapshot.json");
 const bundledPath = "/package/data/bundled/snapshot.json";
 
 function snapshot(overrides: Record<string, unknown> = {}): string {
@@ -26,7 +28,7 @@ function reader(files: Readonly<Record<string, string>>) {
 describe("loadSnapshot", () => {
   it("uses a valid local snapshot before bundled data", async () => {
     const loaded = await loadSnapshot({
-      dataDir: "/cache/palbreed",
+      dataDir,
       bundledPath,
       readFileImpl: reader({
         [localPath]: snapshot({ dataVersion: "local" }),
@@ -42,7 +44,7 @@ describe("loadSnapshot", () => {
 
   it("uses bundled data when local data is absent without an invalid warning", async () => {
     const loaded = await loadSnapshot({
-      dataDir: "/cache/palbreed",
+      dataDir,
       bundledPath,
       readFileImpl: reader({ [bundledPath]: snapshot() }),
     });
@@ -55,7 +57,7 @@ describe("loadSnapshot", () => {
   it("falls back to bundled data and warns when local JSON or schema is invalid", async () => {
     for (const invalidLocal of ["{", snapshot({ schemaVersion: 2 })]) {
       const loaded = await loadSnapshot({
-        dataDir: "/cache/palbreed",
+        dataDir,
         bundledPath,
         readFileImpl: reader({ [localPath]: invalidLocal, [bundledPath]: snapshot() }),
       });
@@ -75,7 +77,7 @@ describe("loadSnapshot", () => {
       return snapshot();
     };
 
-    const loaded = await loadSnapshot({ dataDir: "/cache/palbreed", bundledPath, readFileImpl });
+    const loaded = await loadSnapshot({ dataDir, bundledPath, readFileImpl });
 
     expect(loaded.source).toBe("bundled");
     expect(loaded.warnings).toEqual(["LOCAL_DATA_INVALID_FALLBACK_TO_BUNDLED"]);
@@ -83,7 +85,7 @@ describe("loadSnapshot", () => {
 
   it("keeps an older valid local snapshot and emits a stale warning", async () => {
     const loaded = await loadSnapshot({
-      dataDir: "/cache/palbreed",
+      dataDir,
       bundledPath,
       readFileImpl: reader({
         [localPath]: snapshot({ dataVersion: "old", generatedAt: "2025-01-01T00:00:00.000Z" }),
@@ -98,7 +100,7 @@ describe("loadSnapshot", () => {
 
   it("does not warn when local and bundled versions match", async () => {
     const loaded = await loadSnapshot({
-      dataDir: "/cache/palbreed",
+      dataDir,
       bundledPath,
       readFileImpl: reader({
         [localPath]: snapshot({ generatedAt: "2025-01-01T00:00:00.000Z" }),
@@ -112,7 +114,7 @@ describe("loadSnapshot", () => {
   it("throws DATA_UNAVAILABLE with diagnostic categories when neither source is usable", async () => {
     await expect(
       loadSnapshot({
-        dataDir: "/cache/palbreed",
+        dataDir,
         bundledPath,
         readFileImpl: reader({ [localPath]: "{", [bundledPath]: snapshot({ schemaVersion: 2 }) }),
       }),
@@ -138,7 +140,7 @@ describe("loadSnapshot", () => {
     };
 
     await expect(
-      loadSnapshot({ dataDir: "/cache/palbreed", bundledPath, readFileImpl }),
+      loadSnapshot({ dataDir, bundledPath, readFileImpl }),
     ).rejects.toMatchObject({
       code: "DATA_UNAVAILABLE",
       details: {

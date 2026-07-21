@@ -14,7 +14,7 @@ function read(url: URL): string {
 }
 
 function parseFrontmatter(markdown: string): Record<string, string> {
-  const match = /^---\n([\s\S]*?)\n---\n/u.exec(markdown);
+  const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n/u.exec(markdown);
   expect(match, "SKILL.md must start with YAML frontmatter").not.toBeNull();
   return Object.fromEntries(
     (match?.[1] ?? "")
