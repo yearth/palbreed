@@ -1,0 +1,6134 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "1.0.1.100619",
+  "dataVersion": "80820384ae9c",
+  "generatedAt": "2026-07-21T06:15:37.005Z",
+  "pals": [
+    {
+      "id": "SheepBall",
+      "names": {
+        "zhCN": "棉悠悠",
+        "enUS": "Lamball"
+      },
+      "aliases": [],
+      "dexNo": 1,
+      "dexSuffix": "",
+      "rank": 3050,
+      "duplicatePriority": 305000,
+      "tableIndex": 378,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "PinkCat",
+      "names": {
+        "zhCN": "捣蛋猫",
+        "enUS": "Cattiva"
+      },
+      "aliases": [],
+      "dexNo": 2,
+      "dexSuffix": "",
+      "rank": 2760,
+      "duplicatePriority": 276000,
+      "tableIndex": 399,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ChickenPal",
+      "names": {
+        "zhCN": "皮皮鸡",
+        "enUS": "Chikipi"
+      },
+      "aliases": [],
+      "dexNo": 3,
+      "dexSuffix": "",
+      "rank": 3080,
+      "duplicatePriority": 308000,
+      "tableIndex": 417,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Carbunclo",
+      "names": {
+        "zhCN": "翠叶鼠",
+        "enUS": "Lifmunk"
+      },
+      "aliases": [],
+      "dexNo": 4,
+      "dexSuffix": "",
+      "rank": 3020,
+      "duplicatePriority": 302000,
+      "tableIndex": 355,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BluePlatypus",
+      "names": {
+        "zhCN": "冲浪鸭",
+        "enUS": "Fuack"
+      },
+      "aliases": [],
+      "dexNo": 5,
+      "dexSuffix": "",
+      "rank": 2980,
+      "duplicatePriority": 298000,
+      "tableIndex": 412,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BluePlatypus_Fire",
+      "names": {
+        "zhCN": "热浪鸭",
+        "enUS": "Fuack Ignis"
+      },
+      "aliases": [],
+      "dexNo": 5,
+      "dexSuffix": "B",
+      "rank": 2300,
+      "duplicatePriority": 575,
+      "tableIndex": 413,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CuteFox",
+      "names": {
+        "zhCN": "玉藻狐",
+        "enUS": "Vixy"
+      },
+      "aliases": [],
+      "dexNo": 6,
+      "dexSuffix": "",
+      "rank": 3060,
+      "duplicatePriority": 306000,
+      "tableIndex": 436,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlyingManta",
+      "names": {
+        "zhCN": "鲁米儿",
+        "enUS": "Celaray"
+      },
+      "aliases": [],
+      "dexNo": 7,
+      "dexSuffix": "",
+      "rank": 2740,
+      "duplicatePriority": 274000,
+      "tableIndex": 499,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlyingManta_Thunder",
+      "names": {
+        "zhCN": "雷米儿",
+        "enUS": "Celaray Lux"
+      },
+      "aliases": [],
+      "dexNo": 7,
+      "dexSuffix": "B",
+      "rank": 2380,
+      "duplicatePriority": 574,
+      "tableIndex": 500,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WoolFox",
+      "names": {
+        "zhCN": "米露菲",
+        "enUS": "Cremis"
+      },
+      "aliases": [],
+      "dexNo": 8,
+      "dexSuffix": "",
+      "rank": 2890,
+      "duplicatePriority": 289000,
+      "tableIndex": 509,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KendoFrog",
+      "names": {
+        "zhCN": "武道蛙",
+        "enUS": "Croajiro"
+      },
+      "aliases": [],
+      "dexNo": 9,
+      "dexSuffix": "",
+      "rank": 2600,
+      "duplicatePriority": 260000,
+      "tableIndex": 517,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KendoFrog_Dark",
+      "names": {
+        "zhCN": "极道蛙",
+        "enUS": "Croajiro Noct"
+      },
+      "aliases": [],
+      "dexNo": 9,
+      "dexSuffix": "B",
+      "rank": 1860,
+      "duplicatePriority": 186000,
+      "tableIndex": 518,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LeafMomonga",
+      "names": {
+        "zhCN": "达鼠泥",
+        "enUS": "Herbil"
+      },
+      "aliases": [],
+      "dexNo": 10,
+      "dexSuffix": "",
+      "rank": 2630,
+      "duplicatePriority": 263000,
+      "tableIndex": 632,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Ganesha",
+      "names": {
+        "zhCN": "壶小象",
+        "enUS": "Teafant"
+      },
+      "aliases": [],
+      "dexNo": 11,
+      "dexSuffix": "",
+      "rank": 3070,
+      "duplicatePriority": 307000,
+      "tableIndex": 362,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "PlantSlime",
+      "names": {
+        "zhCN": "叶泥泥",
+        "enUS": "Gumoss"
+      },
+      "aliases": [],
+      "dexNo": 12,
+      "dexSuffix": "",
+      "rank": 2950,
+      "duplicatePriority": 295000,
+      "tableIndex": 474,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SamuraiDog",
+      "names": {
+        "zhCN": "宗铭丸",
+        "enUS": "Pupperai"
+      },
+      "aliases": [],
+      "dexNo": 13,
+      "dexSuffix": "",
+      "rank": 2930,
+      "duplicatePriority": 293000,
+      "tableIndex": 660,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CloverFairy",
+      "names": {
+        "zhCN": "幸叶茸",
+        "enUS": "Clovee"
+      },
+      "aliases": [],
+      "dexNo": 14,
+      "dexSuffix": "",
+      "rank": 2970,
+      "duplicatePriority": 297000,
+      "tableIndex": 643,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Hedgehog",
+      "names": {
+        "zhCN": "电棘鼠",
+        "enUS": "Jolthog"
+      },
+      "aliases": [],
+      "dexNo": 15,
+      "dexSuffix": "",
+      "rank": 3030,
+      "duplicatePriority": 303000,
+      "tableIndex": 366,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Hedgehog_Ice",
+      "names": {
+        "zhCN": "冰刺鼠",
+        "enUS": "Jolthog Cryst"
+      },
+      "aliases": [],
+      "dexNo": 15,
+      "dexSuffix": "B",
+      "rank": 2850,
+      "duplicatePriority": 285000,
+      "tableIndex": 367,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "NegativeKoala",
+      "names": {
+        "zhCN": "瞅什魔",
+        "enUS": "Depresso"
+      },
+      "aliases": [],
+      "dexNo": 16,
+      "dexSuffix": "",
+      "rank": 3000,
+      "duplicatePriority": 300000,
+      "tableIndex": 400,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Penguin",
+      "names": {
+        "zhCN": "企丸丸",
+        "enUS": "Pengullet"
+      },
+      "aliases": [],
+      "dexNo": 17,
+      "dexSuffix": "",
+      "rank": 2960,
+      "duplicatePriority": 296000,
+      "tableIndex": 373,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Penguin_Electric",
+      "names": {
+        "zhCN": "闪丸丸",
+        "enUS": "Pengullet Lux"
+      },
+      "aliases": [],
+      "dexNo": 17,
+      "dexSuffix": "B",
+      "rank": 2490,
+      "duplicatePriority": 572,
+      "tableIndex": 374,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CaptainPenguin",
+      "names": {
+        "zhCN": "企丸王",
+        "enUS": "Penking"
+      },
+      "aliases": [],
+      "dexNo": 18,
+      "dexSuffix": "",
+      "rank": 2070,
+      "duplicatePriority": 207000,
+      "tableIndex": 488,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CaptainPenguin_Black",
+      "names": {
+        "zhCN": "闪丸王",
+        "enUS": "Penking Lux"
+      },
+      "aliases": [],
+      "dexNo": 18,
+      "dexSuffix": "B",
+      "rank": 1850,
+      "duplicatePriority": 573,
+      "tableIndex": 489,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WizardOwl",
+      "names": {
+        "zhCN": "啼卡尔",
+        "enUS": "Hoocrates"
+      },
+      "aliases": [],
+      "dexNo": 19,
+      "dexSuffix": "",
+      "rank": 2940,
+      "duplicatePriority": 294000,
+      "tableIndex": 440,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Alpaca",
+      "names": {
+        "zhCN": "美露帕",
+        "enUS": "Melpaca"
+      },
+      "aliases": [],
+      "dexNo": 20,
+      "dexSuffix": "",
+      "rank": 2720,
+      "duplicatePriority": 272000,
+      "tableIndex": 393,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KingAlpaca",
+      "names": {
+        "zhCN": "君王美露帕",
+        "enUS": "Kingpaca"
+      },
+      "aliases": [],
+      "dexNo": 21,
+      "dexSuffix": "",
+      "rank": 2220,
+      "duplicatePriority": 222000,
+      "tableIndex": 472,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KingAlpaca_Ice",
+      "names": {
+        "zhCN": "冰帝美露帕",
+        "enUS": "Kingpaca Cryst"
+      },
+      "aliases": [],
+      "dexNo": 21,
+      "dexSuffix": "B",
+      "rank": 1530,
+      "duplicatePriority": 153000,
+      "tableIndex": 473,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "DreamDemon",
+      "names": {
+        "zhCN": "寐魔",
+        "enUS": "Daedream"
+      },
+      "aliases": [],
+      "dexNo": 22,
+      "dexSuffix": "",
+      "rank": 2910,
+      "duplicatePriority": 291000,
+      "tableIndex": 466,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Monkey",
+      "names": {
+        "zhCN": "新叶猿",
+        "enUS": "Tanzee"
+      },
+      "aliases": [],
+      "dexNo": 23,
+      "dexSuffix": "",
+      "rank": 2900,
+      "duplicatePriority": 290000,
+      "tableIndex": 467,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Monkey_Fire",
+      "names": {
+        "zhCN": "秋叶猿",
+        "enUS": "Tanzee Ignis"
+      },
+      "aliases": [],
+      "dexNo": 23,
+      "dexSuffix": "B",
+      "rank": 2830,
+      "duplicatePriority": 283000,
+      "tableIndex": 469,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "NightFox",
+      "names": {
+        "zhCN": "露娜蒂",
+        "enUS": "Nox"
+      },
+      "aliases": [],
+      "dexNo": 24,
+      "dexSuffix": "",
+      "rank": 2920,
+      "duplicatePriority": 292000,
+      "tableIndex": 487,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LavaGirl",
+      "names": {
+        "zhCN": "融焰娘",
+        "enUS": "Flambelle"
+      },
+      "aliases": [],
+      "dexNo": 25,
+      "dexSuffix": "",
+      "rank": 2700,
+      "duplicatePriority": 270000,
+      "tableIndex": 512,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlameBambi",
+      "names": {
+        "zhCN": "燎火鹿",
+        "enUS": "Rooby"
+      },
+      "aliases": [],
+      "dexNo": 26,
+      "dexSuffix": "",
+      "rank": 2870,
+      "duplicatePriority": 287000,
+      "tableIndex": 513,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Bastet",
+      "names": {
+        "zhCN": "喵丝特",
+        "enUS": "Mau"
+      },
+      "aliases": [],
+      "dexNo": 27,
+      "dexSuffix": "",
+      "rank": 3040,
+      "duplicatePriority": 304000,
+      "tableIndex": 352,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Bastet_Ice",
+      "names": {
+        "zhCN": "冰丝特",
+        "enUS": "Mau Cryst"
+      },
+      "aliases": [],
+      "dexNo": 27,
+      "dexSuffix": "B",
+      "rank": 2750,
+      "duplicatePriority": 275000,
+      "tableIndex": 353,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Boar",
+      "names": {
+        "zhCN": "草莽猪",
+        "enUS": "Rushoar"
+      },
+      "aliases": [],
+      "dexNo": 28,
+      "dexSuffix": "",
+      "rank": 2880,
+      "duplicatePriority": 288000,
+      "tableIndex": 354,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Kitsunebi",
+      "names": {
+        "zhCN": "火绒狐",
+        "enUS": "Foxparks"
+      },
+      "aliases": [],
+      "dexNo": 29,
+      "dexSuffix": "",
+      "rank": 2990,
+      "duplicatePriority": 299000,
+      "tableIndex": 370,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Kitsunebi_Ice",
+      "names": {
+        "zhCN": "雪绒狐",
+        "enUS": "Foxparks Cryst"
+      },
+      "aliases": [],
+      "dexNo": 29,
+      "dexSuffix": "B",
+      "rank": 2500,
+      "duplicatePriority": 250000,
+      "tableIndex": 610,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "NegativeOctopus",
+      "names": {
+        "zhCN": "勾魂鱿",
+        "enUS": "Killamari"
+      },
+      "aliases": [],
+      "dexNo": 30,
+      "dexSuffix": "",
+      "rank": 2770,
+      "duplicatePriority": 277000,
+      "tableIndex": 443,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "NegativeOctopus_Neutral",
+      "names": {
+        "zhCN": "蚀魂鱿",
+        "enUS": "Killamari Primo"
+      },
+      "aliases": [],
+      "dexNo": 30,
+      "dexSuffix": "B",
+      "rank": 2540,
+      "duplicatePriority": 571,
+      "tableIndex": 444,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CuteMole",
+      "names": {
+        "zhCN": "遁地鼠",
+        "enUS": "Fuddler"
+      },
+      "aliases": [],
+      "dexNo": 31,
+      "dexSuffix": "",
+      "rank": 2790,
+      "duplicatePriority": 279000,
+      "tableIndex": 461,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Deer",
+      "names": {
+        "zhCN": "紫霞鹿",
+        "enUS": "Eikthyrdeer"
+      },
+      "aliases": [],
+      "dexNo": 32,
+      "dexSuffix": "",
+      "rank": 2710,
+      "duplicatePriority": 271000,
+      "tableIndex": 357,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Deer_Ground",
+      "names": {
+        "zhCN": "祇岳鹿",
+        "enUS": "Eikthyrdeer Terra"
+      },
+      "aliases": [],
+      "dexNo": 32,
+      "dexSuffix": "B",
+      "rank": 2580,
+      "duplicatePriority": 258000,
+      "tableIndex": 358,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Garm",
+      "names": {
+        "zhCN": "猎狼",
+        "enUS": "Direhowl"
+      },
+      "aliases": [],
+      "dexNo": 33,
+      "dexSuffix": "",
+      "rank": 2680,
+      "duplicatePriority": 268000,
+      "tableIndex": 363,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BerryGoat",
+      "names": {
+        "zhCN": "灌木羊",
+        "enUS": "Caprity"
+      },
+      "aliases": [],
+      "dexNo": 34,
+      "dexSuffix": "",
+      "rank": 2610,
+      "duplicatePriority": 261000,
+      "tableIndex": 431,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BerryGoat_Dark",
+      "names": {
+        "zhCN": "郁木羊",
+        "enUS": "Caprity Noct"
+      },
+      "aliases": [],
+      "dexNo": 34,
+      "dexSuffix": "B",
+      "rank": 1940,
+      "duplicatePriority": 194000,
+      "tableIndex": 611,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MopBaby",
+      "names": {
+        "zhCN": "毛掸儿",
+        "enUS": "Swee"
+      },
+      "aliases": [],
+      "dexNo": 35,
+      "dexSuffix": "",
+      "rank": 2840,
+      "duplicatePriority": 284000,
+      "tableIndex": 477,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MopKing",
+      "names": {
+        "zhCN": "毛老爹",
+        "enUS": "Sweepa"
+      },
+      "aliases": [],
+      "dexNo": 36,
+      "dexSuffix": "",
+      "rank": 2150,
+      "duplicatePriority": 215000,
+      "tableIndex": 478,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "TentacleTurtle",
+      "names": {
+        "zhCN": "盔盔仔",
+        "enUS": "Turtacle"
+      },
+      "aliases": [],
+      "dexNo": 37,
+      "dexSuffix": "",
+      "rank": 2410,
+      "duplicatePriority": 241000,
+      "tableIndex": 344,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "TentacleTurtle_Ground",
+      "names": {
+        "zhCN": "金盔仔",
+        "enUS": "Turtacle Terra"
+      },
+      "aliases": [],
+      "dexNo": 37,
+      "dexSuffix": "B",
+      "rank": 1330,
+      "duplicatePriority": 577,
+      "tableIndex": 345,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WindChimes",
+      "names": {
+        "zhCN": "吊缚灵",
+        "enUS": "Hangyu"
+      },
+      "aliases": [],
+      "dexNo": 38,
+      "dexSuffix": "",
+      "rank": 2780,
+      "duplicatePriority": 278000,
+      "tableIndex": 382,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WindChimes_Ice",
+      "names": {
+        "zhCN": "冰缚灵",
+        "enUS": "Hangyu Cryst"
+      },
+      "aliases": [],
+      "dexNo": 38,
+      "dexSuffix": "B",
+      "rank": 2510,
+      "duplicatePriority": 251000,
+      "tableIndex": 383,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SweetsSheep",
+      "names": {
+        "zhCN": "棉花糖",
+        "enUS": "Woolipop"
+      },
+      "aliases": [],
+      "dexNo": 39,
+      "dexSuffix": "",
+      "rank": 2820,
+      "duplicatePriority": 282000,
+      "tableIndex": 390,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SweetsSheep_Ground",
+      "names": {
+        "zhCN": "可可棉花糖",
+        "enUS": "Woolipop Terra"
+      },
+      "aliases": [],
+      "dexNo": 39,
+      "dexSuffix": "B",
+      "rank": 2030,
+      "duplicatePriority": 203000,
+      "tableIndex": 391,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CowPal",
+      "names": {
+        "zhCN": "波霸牛",
+        "enUS": "Mozzarina"
+      },
+      "aliases": [],
+      "dexNo": 40,
+      "dexSuffix": "",
+      "rank": 2800,
+      "duplicatePriority": 280000,
+      "tableIndex": 445,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BlueDragon",
+      "names": {
+        "zhCN": "碧海龙",
+        "enUS": "Azurobe"
+      },
+      "aliases": [],
+      "dexNo": 41,
+      "dexSuffix": "",
+      "rank": 1830,
+      "duplicatePriority": 183000,
+      "tableIndex": 397,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BlueDragon_Ice",
+      "names": {
+        "zhCN": "碧月龙",
+        "enUS": "Azurobe Cryst"
+      },
+      "aliases": [],
+      "dexNo": 41,
+      "dexSuffix": "B",
+      "rank": 1220,
+      "duplicatePriority": 578,
+      "tableIndex": 398,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ElecCat",
+      "names": {
+        "zhCN": "伏特喵",
+        "enUS": "Sparkit"
+      },
+      "aliases": [],
+      "dexNo": 42,
+      "dexSuffix": "",
+      "rank": 3010,
+      "duplicatePriority": 301000,
+      "tableIndex": 420,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Kelpie",
+      "names": {
+        "zhCN": "水灵儿",
+        "enUS": "Kelpsea"
+      },
+      "aliases": [],
+      "dexNo": 43,
+      "dexSuffix": "",
+      "rank": 2810,
+      "duplicatePriority": 281000,
+      "tableIndex": 441,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Kelpie_Fire",
+      "names": {
+        "zhCN": "火灵儿",
+        "enUS": "Kelpsea Ignis"
+      },
+      "aliases": [],
+      "dexNo": 43,
+      "dexSuffix": "B",
+      "rank": 2470,
+      "duplicatePriority": 247000,
+      "tableIndex": 442,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "PinkRabbit",
+      "names": {
+        "zhCN": "姬小兔",
+        "enUS": "Ribbuny"
+      },
+      "aliases": [],
+      "dexNo": 44,
+      "dexSuffix": "",
+      "rank": 2860,
+      "duplicatePriority": 286000,
+      "tableIndex": 481,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "PinkRabbit_Grass",
+      "names": {
+        "zhCN": "艾小兔",
+        "enUS": "Ribbuny Botan"
+      },
+      "aliases": [],
+      "dexNo": 44,
+      "dexSuffix": "B",
+      "rank": 2460,
+      "duplicatePriority": 246000,
+      "tableIndex": 612,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "JellyfishFairy",
+      "names": {
+        "zhCN": "海月仙",
+        "enUS": "Jelliette"
+      },
+      "aliases": [],
+      "dexNo": 45,
+      "dexSuffix": "",
+      "rank": 2650,
+      "duplicatePriority": 265000,
+      "tableIndex": 560,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "JellyfishGhost",
+      "names": {
+        "zhCN": "海月灵",
+        "enUS": "Jellroy"
+      },
+      "aliases": [],
+      "dexNo": 46,
+      "dexSuffix": "",
+      "rank": 2590,
+      "duplicatePriority": 259000,
+      "tableIndex": 657,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ClioneTwins",
+      "names": {
+        "zhCN": "莉欧·莉涅",
+        "enUS": "Amione"
+      },
+      "aliases": [],
+      "dexNo": 47,
+      "dexSuffix": "",
+      "rank": 2520,
+      "duplicatePriority": 252000,
+      "tableIndex": 707,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "OctopusGirl",
+      "names": {
+        "zhCN": "墨沫姬",
+        "enUS": "Gloopie"
+      },
+      "aliases": [],
+      "dexNo": 48,
+      "dexSuffix": "",
+      "rank": 2530,
+      "duplicatePriority": 253000,
+      "tableIndex": 556,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "OctopusGirl_Neutral",
+      "names": {
+        "zhCN": "梦沫姬",
+        "enUS": "Gloopie Primo"
+      },
+      "aliases": [],
+      "dexNo": 48,
+      "dexSuffix": "B",
+      "rank": 1630,
+      "duplicatePriority": 163000,
+      "tableIndex": 557,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Eagle",
+      "names": {
+        "zhCN": "天擒鸟",
+        "enUS": "Galeclaw"
+      },
+      "aliases": [],
+      "dexNo": 49,
+      "dexSuffix": "",
+      "rank": 2570,
+      "duplicatePriority": 257000,
+      "tableIndex": 360,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GhostBlackCat",
+      "names": {
+        "zhCN": "念影喵",
+        "enUS": "Wispaw"
+      },
+      "aliases": [],
+      "dexNo": 50,
+      "dexSuffix": "",
+      "rank": 2250,
+      "duplicatePriority": 225000,
+      "tableIndex": 645,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "HawkBird",
+      "names": {
+        "zhCN": "疾风隼",
+        "enUS": "Nitewing"
+      },
+      "aliases": [],
+      "dexNo": 51,
+      "dexSuffix": "",
+      "rank": 2560,
+      "duplicatePriority": 256000,
+      "tableIndex": 449,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CatBat",
+      "names": {
+        "zhCN": "猫蝠怪",
+        "enUS": "Tombat"
+      },
+      "aliases": [],
+      "dexNo": 52,
+      "dexSuffix": "",
+      "rank": 2340,
+      "duplicatePriority": 234000,
+      "tableIndex": 455,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ColorfulBird",
+      "names": {
+        "zhCN": "炸蛋鸟",
+        "enUS": "Tocotoco"
+      },
+      "aliases": [],
+      "dexNo": 53,
+      "dexSuffix": "",
+      "rank": 2730,
+      "duplicatePriority": 273000,
+      "tableIndex": 356,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Kirin",
+      "names": {
+        "zhCN": "雷角马",
+        "enUS": "Univolt"
+      },
+      "aliases": [],
+      "dexNo": 54,
+      "dexSuffix": "",
+      "rank": 2270,
+      "duplicatePriority": 227000,
+      "tableIndex": 368,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Kirin_Ice",
+      "names": {
+        "zhCN": "凌角马",
+        "enUS": "Univolt Cryst"
+      },
+      "aliases": [],
+      "dexNo": 54,
+      "dexSuffix": "B",
+      "rank": 540,
+      "duplicatePriority": 54000,
+      "tableIndex": 369,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SharkKid",
+      "names": {
+        "zhCN": "鲨小子",
+        "enUS": "Gobfin"
+      },
+      "aliases": [],
+      "dexNo": 55,
+      "dexSuffix": "",
+      "rank": 2550,
+      "duplicatePriority": 255000,
+      "tableIndex": 376,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SharkKid_Fire",
+      "names": {
+        "zhCN": "红小鲨",
+        "enUS": "Gobfin Ignis"
+      },
+      "aliases": [],
+      "dexNo": 55,
+      "dexSuffix": "B",
+      "rank": 2430,
+      "duplicatePriority": 243000,
+      "tableIndex": 377,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Werewolf",
+      "names": {
+        "zhCN": "月镰魔",
+        "enUS": "Loupmoon"
+      },
+      "aliases": [],
+      "dexNo": 56,
+      "dexSuffix": "",
+      "rank": 2110,
+      "duplicatePriority": 211000,
+      "tableIndex": 381,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Werewolf_Ice",
+      "names": {
+        "zhCN": "霜镰魔",
+        "enUS": "Loupmoon Cryst"
+      },
+      "aliases": [],
+      "dexNo": 56,
+      "dexSuffix": "B",
+      "rank": 1290,
+      "duplicatePriority": 129000,
+      "tableIndex": 613,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "DarkCrow",
+      "names": {
+        "zhCN": "黑鸦隐士",
+        "enUS": "Cawgnito"
+      },
+      "aliases": [],
+      "dexNo": 57,
+      "dexSuffix": "",
+      "rank": 2370,
+      "duplicatePriority": 237000,
+      "tableIndex": 396,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlameBuffalo",
+      "names": {
+        "zhCN": "炽焰牛",
+        "enUS": "Arsox"
+      },
+      "aliases": [],
+      "dexNo": 58,
+      "dexSuffix": "",
+      "rank": 2320,
+      "duplicatePriority": 232000,
+      "tableIndex": 458,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FluffyBird",
+      "names": {
+        "zhCN": "雪绵啾",
+        "enUS": "Muffly"
+      },
+      "aliases": [],
+      "dexNo": 59,
+      "dexSuffix": "",
+      "rank": 2480,
+      "duplicatePriority": 248000,
+      "tableIndex": 701,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LittleBriarRose",
+      "names": {
+        "zhCN": "荊棘魔仙",
+        "enUS": "Bristla"
+      },
+      "aliases": [],
+      "dexNo": 60,
+      "dexSuffix": "",
+      "rank": 2690,
+      "duplicatePriority": 269000,
+      "tableIndex": 371,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CuteButterfly",
+      "names": {
+        "zhCN": "幻悦蝶",
+        "enUS": "Cinnamoth"
+      },
+      "aliases": [],
+      "dexNo": 61,
+      "dexSuffix": "",
+      "rank": 2620,
+      "duplicatePriority": 262000,
+      "tableIndex": 505,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ElecPomeranian",
+      "names": {
+        "zhCN": "电汪汪",
+        "enUS": "Puffolt"
+      },
+      "aliases": [],
+      "dexNo": 62,
+      "dexSuffix": "",
+      "rank": 2360,
+      "duplicatePriority": 236000,
+      "tableIndex": 644,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FairyDragon",
+      "names": {
+        "zhCN": "精灵龙",
+        "enUS": "Elphidran"
+      },
+      "aliases": [],
+      "dexNo": 63,
+      "dexSuffix": "",
+      "rank": 2280,
+      "duplicatePriority": 228000,
+      "tableIndex": 388,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FairyDragon_Water",
+      "names": {
+        "zhCN": "水灵龙",
+        "enUS": "Elphidran Aqua"
+      },
+      "aliases": [],
+      "dexNo": 63,
+      "dexSuffix": "B",
+      "rank": 1640,
+      "duplicatePriority": 164000,
+      "tableIndex": 389,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BirdDragon",
+      "names": {
+        "zhCN": "烽歌龙",
+        "enUS": "Vanwyrm"
+      },
+      "aliases": [],
+      "dexNo": 64,
+      "dexSuffix": "",
+      "rank": 1650,
+      "duplicatePriority": 165000,
+      "tableIndex": 415,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BirdDragon_Ice",
+      "names": {
+        "zhCN": "霜歌龙",
+        "enUS": "Vanwyrm Cryst"
+      },
+      "aliases": [],
+      "dexNo": 64,
+      "dexSuffix": "B",
+      "rank": 1430,
+      "duplicatePriority": 143000,
+      "tableIndex": 416,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CatVampire",
+      "names": {
+        "zhCN": "夜幕魔蝠",
+        "enUS": "Felbat"
+      },
+      "aliases": [],
+      "dexNo": 65,
+      "dexSuffix": "",
+      "rank": 1570,
+      "duplicatePriority": 157000,
+      "tableIndex": 425,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "VioletFairy",
+      "names": {
+        "zhCN": "薇莉塔",
+        "enUS": "Vaelet"
+      },
+      "aliases": [],
+      "dexNo": 66,
+      "dexSuffix": "",
+      "rank": 1480,
+      "duplicatePriority": 148000,
+      "tableIndex": 448,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SoldierBee",
+      "names": {
+        "zhCN": "骑士蜂",
+        "enUS": "Beegarde"
+      },
+      "aliases": [],
+      "dexNo": 67,
+      "dexSuffix": "",
+      "rank": 2350,
+      "duplicatePriority": 235000,
+      "tableIndex": 454,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "QueenBee",
+      "names": {
+        "zhCN": "女皇蜂",
+        "enUS": "Elizabee"
+      },
+      "aliases": [],
+      "dexNo": 68,
+      "dexSuffix": "",
+      "rank": 1790,
+      "duplicatePriority": 179000,
+      "tableIndex": 453,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "PinkLizard",
+      "names": {
+        "zhCN": "博爱蜥",
+        "enUS": "Lovander"
+      },
+      "aliases": [],
+      "dexNo": 69,
+      "dexSuffix": "",
+      "rank": 2090,
+      "duplicatePriority": 209000,
+      "tableIndex": 439,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "NaughtyCat",
+      "names": {
+        "zhCN": "笑魇猫",
+        "enUS": "Grintale"
+      },
+      "aliases": [],
+      "dexNo": 70,
+      "dexSuffix": "",
+      "rank": 2120,
+      "duplicatePriority": 212000,
+      "tableIndex": 504,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "PurpleSpider",
+      "names": {
+        "zhCN": "桃蛛娘",
+        "enUS": "Tarantriss"
+      },
+      "aliases": [],
+      "dexNo": 71,
+      "dexSuffix": "",
+      "rank": 1730,
+      "duplicatePriority": 173000,
+      "tableIndex": 552,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "IceSeal",
+      "names": {
+        "zhCN": "香草豹冰",
+        "enUS": "Polapup"
+      },
+      "aliases": [],
+      "dexNo": 72,
+      "dexSuffix": "",
+      "rank": 1660,
+      "duplicatePriority": 166000,
+      "tableIndex": 641,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "IceSeal_Ground",
+      "names": {
+        "zhCN": "巧克力豹冰",
+        "enUS": "Polapup Terra"
+      },
+      "aliases": [],
+      "dexNo": 72,
+      "dexSuffix": "B",
+      "rank": 1100,
+      "duplicatePriority": 110000,
+      "tableIndex": 642,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LizardMan",
+      "names": {
+        "zhCN": "朋克蜥",
+        "enUS": "Leezpunk"
+      },
+      "aliases": [],
+      "dexNo": 73,
+      "dexSuffix": "",
+      "rank": 2670,
+      "duplicatePriority": 267000,
+      "tableIndex": 410,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LizardMan_Fire",
+      "names": {
+        "zhCN": "热血蜥",
+        "enUS": "Leezpunk Ignis"
+      },
+      "aliases": [],
+      "dexNo": 73,
+      "dexSuffix": "B",
+      "rank": 2640,
+      "duplicatePriority": 264000,
+      "tableIndex": 411,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Gorilla",
+      "names": {
+        "zhCN": "铁拳猿",
+        "enUS": "Gorirat"
+      },
+      "aliases": [],
+      "dexNo": 74,
+      "dexSuffix": "",
+      "rank": 2140,
+      "duplicatePriority": 214000,
+      "tableIndex": 364,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Gorilla_Ground",
+      "names": {
+        "zhCN": "石掌猿",
+        "enUS": "Gorirat Terra"
+      },
+      "aliases": [],
+      "dexNo": 74,
+      "dexSuffix": "B",
+      "rank": 1880,
+      "duplicatePriority": 188000,
+      "tableIndex": 365,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Serpent",
+      "names": {
+        "zhCN": "滑水蛇",
+        "enUS": "Surfent"
+      },
+      "aliases": [],
+      "dexNo": 75,
+      "dexSuffix": "",
+      "rank": 2440,
+      "duplicatePriority": 244000,
+      "tableIndex": 394,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Serpent_Ground",
+      "names": {
+        "zhCN": "流沙蛇",
+        "enUS": "Surfent Terra"
+      },
+      "aliases": [],
+      "dexNo": 75,
+      "dexSuffix": "B",
+      "rank": 1840,
+      "duplicatePriority": 184000,
+      "tableIndex": 395,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "RobinHood",
+      "names": {
+        "zhCN": "羽箭射手",
+        "enUS": "Robinquill"
+      },
+      "aliases": [],
+      "dexNo": 76,
+      "dexSuffix": "",
+      "rank": 2260,
+      "duplicatePriority": 226000,
+      "tableIndex": 405,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "RobinHood_Ground",
+      "names": {
+        "zhCN": "山岳射手",
+        "enUS": "Robinquill Terra"
+      },
+      "aliases": [],
+      "dexNo": 76,
+      "dexSuffix": "B",
+      "rank": 2050,
+      "duplicatePriority": 205000,
+      "tableIndex": 406,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlowerRabbit",
+      "names": {
+        "zhCN": "波娜兔",
+        "enUS": "Flopie"
+      },
+      "aliases": [],
+      "dexNo": 77,
+      "dexSuffix": "",
+      "rank": 2660,
+      "duplicatePriority": 266000,
+      "tableIndex": 450,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FoxMage",
+      "names": {
+        "zhCN": "焰巫狐",
+        "enUS": "Wixen"
+      },
+      "aliases": [],
+      "dexNo": 78,
+      "dexSuffix": "",
+      "rank": 2080,
+      "duplicatePriority": 208000,
+      "tableIndex": 437,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FoxMage_Dark",
+      "names": {
+        "zhCN": "幽巫狐",
+        "enUS": "Wixen Noct"
+      },
+      "aliases": [],
+      "dexNo": 78,
+      "dexSuffix": "B",
+      "rank": 1490,
+      "duplicatePriority": 149000,
+      "tableIndex": 438,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CatMage",
+      "names": {
+        "zhCN": "暗巫猫",
+        "enUS": "Katress"
+      },
+      "aliases": [],
+      "dexNo": 79,
+      "dexSuffix": "",
+      "rank": 2040,
+      "duplicatePriority": 204000,
+      "tableIndex": 479,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CatMage_Fire",
+      "names": {
+        "zhCN": "炽巫猫",
+        "enUS": "Katress Ignis"
+      },
+      "aliases": [],
+      "dexNo": 79,
+      "dexSuffix": "B",
+      "rank": 1800,
+      "duplicatePriority": 180000,
+      "tableIndex": 480,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "HadesBird",
+      "names": {
+        "zhCN": "雷冥鸟",
+        "enUS": "Helzephyr"
+      },
+      "aliases": [],
+      "dexNo": 80,
+      "dexSuffix": "",
+      "rank": 1130,
+      "duplicatePriority": 113000,
+      "tableIndex": 494,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "HadesBird_Electric",
+      "names": {
+        "zhCN": "雷鸣鸟",
+        "enUS": "Helzephyr Lux"
+      },
+      "aliases": [],
+      "dexNo": 80,
+      "dexSuffix": "B",
+      "rank": 960,
+      "duplicatePriority": 96000,
+      "tableIndex": 495,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassMinotaur",
+      "names": {
+        "zhCN": "密林陶洛斯",
+        "enUS": "Elgrove"
+      },
+      "aliases": [],
+      "dexNo": 81,
+      "dexSuffix": "",
+      "rank": 2020,
+      "duplicatePriority": 202000,
+      "tableIndex": 716,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassMinotaur_Ice",
+      "names": {
+        "zhCN": "冰峰陶洛斯",
+        "enUS": "Elgrove Cryst"
+      },
+      "aliases": [],
+      "dexNo": 81,
+      "dexSuffix": "B",
+      "rank": 440,
+      "duplicatePriority": 44000,
+      "tableIndex": 717,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Mutant",
+      "names": {
+        "zhCN": "秘斯媞雅",
+        "enUS": "Lunaris"
+      },
+      "aliases": [],
+      "dexNo": 82,
+      "dexSuffix": "",
+      "rank": 2010,
+      "duplicatePriority": 201000,
+      "tableIndex": 372,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FengyunDeeper",
+      "names": {
+        "zhCN": "云海鹿",
+        "enUS": "Fenglope"
+      },
+      "aliases": [],
+      "dexNo": 83,
+      "dexSuffix": "",
+      "rank": 1960,
+      "duplicatePriority": 196000,
+      "tableIndex": 401,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FengyunDeeper_Electric",
+      "names": {
+        "zhCN": "雷隐鹿",
+        "enUS": "Fenglope Lux"
+      },
+      "aliases": [],
+      "dexNo": 83,
+      "dexSuffix": "B",
+      "rank": 900,
+      "duplicatePriority": 90000,
+      "tableIndex": 617,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlowerDinosaur",
+      "names": {
+        "zhCN": "花冠龙",
+        "enUS": "Dinossom"
+      },
+      "aliases": [],
+      "dexNo": 84,
+      "dexSuffix": "",
+      "rank": 2100,
+      "duplicatePriority": 210000,
+      "tableIndex": 418,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlowerDinosaur_Electric",
+      "names": {
+        "zhCN": "雷冠龙",
+        "enUS": "Dinossom Lux"
+      },
+      "aliases": [],
+      "dexNo": 84,
+      "dexSuffix": "B",
+      "rank": 1890,
+      "duplicatePriority": 189000,
+      "tableIndex": 419,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Ronin",
+      "names": {
+        "zhCN": "浪刃武士",
+        "enUS": "Bushi"
+      },
+      "aliases": [],
+      "dexNo": 85,
+      "dexSuffix": "",
+      "rank": 1560,
+      "duplicatePriority": 156000,
+      "tableIndex": 497,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Ronin_Dark",
+      "names": {
+        "zhCN": "鬼刃武士",
+        "enUS": "Bushi Noct"
+      },
+      "aliases": [],
+      "dexNo": 85,
+      "dexSuffix": "B",
+      "rank": 840,
+      "duplicatePriority": 84000,
+      "tableIndex": 498,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "IceCrocodile",
+      "names": {
+        "zhCN": "肚肚鳄",
+        "enUS": "Munchill"
+      },
+      "aliases": [],
+      "dexNo": 86,
+      "dexSuffix": "",
+      "rank": 2130,
+      "duplicatePriority": 213000,
+      "tableIndex": 634,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassMammoth",
+      "names": {
+        "zhCN": "森猛犸",
+        "enUS": "Mammorest"
+      },
+      "aliases": [],
+      "dexNo": 87,
+      "dexSuffix": "",
+      "rank": 1340,
+      "duplicatePriority": 134000,
+      "tableIndex": 423,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassMammoth_Ice",
+      "names": {
+        "zhCN": "雪猛犸",
+        "enUS": "Mammorest Cryst"
+      },
+      "aliases": [],
+      "dexNo": 87,
+      "dexSuffix": "B",
+      "rank": 1070,
+      "duplicatePriority": 107000,
+      "tableIndex": 424,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "StuffedShark",
+      "names": {
+        "zhCN": "布偶鲨",
+        "enUS": "Finsider"
+      },
+      "aliases": [],
+      "dexNo": 88,
+      "dexSuffix": "",
+      "rank": 2450,
+      "duplicatePriority": 245000,
+      "tableIndex": 638,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "StuffedShark_Fire",
+      "names": {
+        "zhCN": "粉粉布偶鲨",
+        "enUS": "Finsider Ignis"
+      },
+      "aliases": [],
+      "dexNo": 88,
+      "dexSuffix": "B",
+      "rank": 2240,
+      "duplicatePriority": 581,
+      "tableIndex": 639,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlowerDoll",
+      "names": {
+        "zhCN": "花丽娜",
+        "enUS": "Petallia"
+      },
+      "aliases": [],
+      "dexNo": 89,
+      "dexSuffix": "",
+      "rank": 1720,
+      "duplicatePriority": 172000,
+      "tableIndex": 502,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FlowerDoll_Fire",
+      "names": {
+        "zhCN": "樱丽娜",
+        "enUS": "Petallia Ignis"
+      },
+      "aliases": [],
+      "dexNo": 89,
+      "dexSuffix": "B",
+      "rank": 820,
+      "duplicatePriority": 82000,
+      "tableIndex": 503,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "PandaGirl",
+      "names": {
+        "zhCN": "莉芳",
+        "enUS": "Leafan"
+      },
+      "aliases": [],
+      "dexNo": 90,
+      "dexSuffix": "",
+      "rank": 1410,
+      "duplicatePriority": 141000,
+      "tableIndex": 715,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Baphomet",
+      "names": {
+        "zhCN": "炎魔羊",
+        "enUS": "Incineram"
+      },
+      "aliases": [],
+      "dexNo": 91,
+      "dexSuffix": "",
+      "rank": 1470,
+      "duplicatePriority": 147000,
+      "tableIndex": 350,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Baphomet_Dark",
+      "names": {
+        "zhCN": "暗魔羊",
+        "enUS": "Incineram Noct"
+      },
+      "aliases": [],
+      "dexNo": 91,
+      "dexSuffix": "B",
+      "rank": 1310,
+      "duplicatePriority": 131000,
+      "tableIndex": 351,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "RaijinDaughter",
+      "names": {
+        "zhCN": "雷鸣童子",
+        "enUS": "Dazzi"
+      },
+      "aliases": [],
+      "dexNo": 92,
+      "dexSuffix": "",
+      "rank": 2400,
+      "duplicatePriority": 240000,
+      "tableIndex": 375,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "RaijinDaughter_Water",
+      "names": {
+        "zhCN": "天阴童子",
+        "enUS": "Dazzi Noct"
+      },
+      "aliases": [],
+      "dexNo": 92,
+      "dexSuffix": "B",
+      "rank": 1910,
+      "duplicatePriority": 191000,
+      "tableIndex": 615,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FireKirin",
+      "names": {
+        "zhCN": "火麒麟",
+        "enUS": "Pyrin"
+      },
+      "aliases": [],
+      "dexNo": 93,
+      "dexSuffix": "",
+      "rank": 1980,
+      "duplicatePriority": 198000,
+      "tableIndex": 386,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FireKirin_Dark",
+      "names": {
+        "zhCN": "邪麒麟",
+        "enUS": "Pyrin Noct"
+      },
+      "aliases": [],
+      "dexNo": 93,
+      "dexSuffix": "B",
+      "rank": 1870,
+      "duplicatePriority": 187000,
+      "tableIndex": 387,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LazyDragon",
+      "names": {
+        "zhCN": "佩克龙",
+        "enUS": "Relaxaurus"
+      },
+      "aliases": [],
+      "dexNo": 94,
+      "dexSuffix": "",
+      "rank": 1090,
+      "duplicatePriority": 109000,
+      "tableIndex": 407,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LazyDragon_Electric",
+      "names": {
+        "zhCN": "派克龙",
+        "enUS": "Relaxaurus Lux"
+      },
+      "aliases": [],
+      "dexNo": 94,
+      "dexSuffix": "B",
+      "rank": 770,
+      "duplicatePriority": 77000,
+      "tableIndex": 408,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "IceFox",
+      "names": {
+        "zhCN": "吹雪狐",
+        "enUS": "Foxcicle"
+      },
+      "aliases": [],
+      "dexNo": 95,
+      "dexSuffix": "",
+      "rank": 1970,
+      "duplicatePriority": 197000,
+      "tableIndex": 464,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ThunderBird",
+      "names": {
+        "zhCN": "迅雷鸟",
+        "enUS": "Beakon"
+      },
+      "aliases": [],
+      "dexNo": 96,
+      "dexSuffix": "",
+      "rank": 1690,
+      "duplicatePriority": 169000,
+      "tableIndex": 482,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ThunderBird_Ice",
+      "names": {
+        "zhCN": "疾霜鸟",
+        "enUS": "Beakon Cryst"
+      },
+      "aliases": [],
+      "dexNo": 96,
+      "dexSuffix": "B",
+      "rank": 580,
+      "duplicatePriority": 58000,
+      "tableIndex": 483,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GhostAnglerfish",
+      "names": {
+        "zhCN": "冥灯鱼",
+        "enUS": "Ghangler"
+      },
+      "aliases": [],
+      "dexNo": 97,
+      "dexSuffix": "",
+      "rank": 880,
+      "duplicatePriority": 88000,
+      "tableIndex": 627,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GhostAnglerfish_Fire",
+      "names": {
+        "zhCN": "炙灯鱼",
+        "enUS": "Ghangler Ignis"
+      },
+      "aliases": [],
+      "dexNo": 97,
+      "dexSuffix": "B",
+      "rank": 720,
+      "duplicatePriority": 72000,
+      "tableIndex": 628,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ThunderDog",
+      "names": {
+        "zhCN": "霹雳犬",
+        "enUS": "Rayhound"
+      },
+      "aliases": [],
+      "dexNo": 98,
+      "dexSuffix": "",
+      "rank": 1920,
+      "duplicatePriority": 192000,
+      "tableIndex": 459,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ThunderDog_Ice",
+      "names": {
+        "zhCN": "凛光犬",
+        "enUS": "Rayhound Cryst"
+      },
+      "aliases": [],
+      "dexNo": 98,
+      "dexSuffix": "B",
+      "rank": 1600,
+      "duplicatePriority": 160000,
+      "tableIndex": 460,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "DarkScorpion",
+      "names": {
+        "zhCN": "冥铠蝎",
+        "enUS": "Menasting"
+      },
+      "aliases": [],
+      "dexNo": 99,
+      "dexSuffix": "",
+      "rank": 1120,
+      "duplicatePriority": 112000,
+      "tableIndex": 506,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "DarkScorpion_Ground",
+      "names": {
+        "zhCN": "金铠蝎",
+        "enUS": "Menasting Terra"
+      },
+      "aliases": [],
+      "dexNo": 99,
+      "dexSuffix": "B",
+      "rank": 640,
+      "duplicatePriority": 64000,
+      "tableIndex": 507,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CactusDoll",
+      "names": {
+        "zhCN": "球抱苞",
+        "enUS": "Needoll"
+      },
+      "aliases": [],
+      "dexNo": 100,
+      "dexSuffix": "",
+      "rank": 2420,
+      "duplicatePriority": 242000,
+      "tableIndex": 635,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CactusDoll_Dark",
+      "names": {
+        "zhCN": "妖抱苞",
+        "enUS": "Needoll Noct"
+      },
+      "aliases": [],
+      "dexNo": 100,
+      "dexSuffix": "B",
+      "rank": 1580,
+      "duplicatePriority": 158000,
+      "tableIndex": 636,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "IceDeer",
+      "names": {
+        "zhCN": "严冬鹿",
+        "enUS": "Reindrix"
+      },
+      "aliases": [],
+      "dexNo": 101,
+      "dexSuffix": "",
+      "rank": 1930,
+      "duplicatePriority": 193000,
+      "tableIndex": 432,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassPanda",
+      "names": {
+        "zhCN": "叶胖达",
+        "enUS": "Mossanda"
+      },
+      "aliases": [],
+      "dexNo": 102,
+      "dexSuffix": "",
+      "rank": 2060,
+      "duplicatePriority": 206000,
+      "tableIndex": 456,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassPanda_Electric",
+      "names": {
+        "zhCN": "雷胖达",
+        "enUS": "Mossanda Lux"
+      },
+      "aliases": [],
+      "dexNo": 102,
+      "dexSuffix": "B",
+      "rank": 1440,
+      "duplicatePriority": 144000,
+      "tableIndex": 457,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WeaselDragon",
+      "names": {
+        "zhCN": "疾旋鼬",
+        "enUS": "Chillet"
+      },
+      "aliases": [],
+      "dexNo": 103,
+      "dexSuffix": "",
+      "rank": 2330,
+      "duplicatePriority": 233000,
+      "tableIndex": 490,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WeaselDragon_Fire",
+      "names": {
+        "zhCN": "桃旋鼬",
+        "enUS": "Chillet Ignis"
+      },
+      "aliases": [],
+      "dexNo": 103,
+      "dexSuffix": "B",
+      "rank": 1950,
+      "duplicatePriority": 195000,
+      "tableIndex": 491,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "RedArmorBird",
+      "names": {
+        "zhCN": "燧火鸟",
+        "enUS": "Ragnahawk"
+      },
+      "aliases": [],
+      "dexNo": 104,
+      "dexSuffix": "",
+      "rank": 1050,
+      "duplicatePriority": 105000,
+      "tableIndex": 496,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "VolcanoDragon",
+      "names": {
+        "zhCN": "流焰龙",
+        "enUS": "Moldron"
+      },
+      "aliases": [],
+      "dexNo": 105,
+      "dexSuffix": "",
+      "rank": 750,
+      "duplicatePriority": 75000,
+      "tableIndex": 534,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "VolcanoDragon_Ice",
+      "names": {
+        "zhCN": "川霜龙",
+        "enUS": "Moldron Cryst"
+      },
+      "aliases": [],
+      "dexNo": 105,
+      "dexSuffix": "B",
+      "rank": 380,
+      "duplicatePriority": 38000,
+      "tableIndex": 535,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "TropicalOstrich",
+      "names": {
+        "zhCN": "咕咕桑葩",
+        "enUS": "Palumba"
+      },
+      "aliases": [],
+      "dexNo": 106,
+      "dexSuffix": "",
+      "rank": 1240,
+      "duplicatePriority": 124000,
+      "tableIndex": 650,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "DrillGame",
+      "names": {
+        "zhCN": "碎岩龟",
+        "enUS": "Digtoise"
+      },
+      "aliases": [],
+      "dexNo": 107,
+      "dexSuffix": "",
+      "rank": 1550,
+      "duplicatePriority": 155000,
+      "tableIndex": 359,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SakuraSaurus",
+      "names": {
+        "zhCN": "连理龙",
+        "enUS": "Broncherry"
+      },
+      "aliases": [],
+      "dexNo": 108,
+      "dexSuffix": "",
+      "rank": 1380,
+      "duplicatePriority": 138000,
+      "tableIndex": 426,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SakuraSaurus_Water",
+      "names": {
+        "zhCN": "海誓龙",
+        "enUS": "Broncherry Aqua"
+      },
+      "aliases": [],
+      "dexNo": 108,
+      "dexSuffix": "B",
+      "rank": 1080,
+      "duplicatePriority": 108000,
+      "tableIndex": 427,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LazyCatfish",
+      "names": {
+        "zhCN": "趴趴鲶",
+        "enUS": "Dumud"
+      },
+      "aliases": [],
+      "dexNo": 109,
+      "dexSuffix": "",
+      "rank": 2290,
+      "duplicatePriority": 229000,
+      "tableIndex": 510,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LazyCatfish_Gold",
+      "names": {
+        "zhCN": "梆梆鲶",
+        "enUS": "Dumud Gild"
+      },
+      "aliases": [],
+      "dexNo": 109,
+      "dexSuffix": "B",
+      "rank": 1620,
+      "duplicatePriority": 576,
+      "tableIndex": 511,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Plesiosaur",
+      "names": {
+        "zhCN": "梁叶龙",
+        "enUS": "Braloha"
+      },
+      "aliases": [],
+      "dexNo": 110,
+      "dexSuffix": "",
+      "rank": 1030,
+      "duplicatePriority": 103000,
+      "tableIndex": 649,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "AmaterasuWolf",
+      "names": {
+        "zhCN": "苍焰狼",
+        "enUS": "Kitsun"
+      },
+      "aliases": [],
+      "dexNo": 111,
+      "dexSuffix": "",
+      "rank": 1670,
+      "duplicatePriority": 167000,
+      "tableIndex": 409,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "AmaterasuWolf_Dark",
+      "names": {
+        "zhCN": "幽焰狼",
+        "enUS": "Kitsun Noct"
+      },
+      "aliases": [],
+      "dexNo": 111,
+      "dexSuffix": "B",
+      "rank": 800,
+      "duplicatePriority": 80000,
+      "tableIndex": 614,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Manticore",
+      "names": {
+        "zhCN": "狱焰王",
+        "enUS": "Blazehowl"
+      },
+      "aliases": [],
+      "dexNo": 112,
+      "dexSuffix": "",
+      "rank": 1360,
+      "duplicatePriority": 136000,
+      "tableIndex": 470,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Manticore_Dark",
+      "names": {
+        "zhCN": "狱阎王",
+        "enUS": "Blazehowl Noct"
+      },
+      "aliases": [],
+      "dexNo": 112,
+      "dexSuffix": "B",
+      "rank": 1270,
+      "duplicatePriority": 127000,
+      "tableIndex": 471,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "HerculesBeetle",
+      "names": {
+        "zhCN": "铠格力斯",
+        "enUS": "Warsect"
+      },
+      "aliases": [],
+      "dexNo": 113,
+      "dexSuffix": "",
+      "rank": 1280,
+      "duplicatePriority": 128000,
+      "tableIndex": 484,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "HerculesBeetle_Ground",
+      "names": {
+        "zhCN": "格鲁力斯",
+        "enUS": "Warsect Terra"
+      },
+      "aliases": [],
+      "dexNo": 113,
+      "dexSuffix": "B",
+      "rank": 630,
+      "duplicatePriority": 63000,
+      "tableIndex": 485,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SnowPeafowl",
+      "names": {
+        "zhCN": "白真雪雀",
+        "enUS": "Frostplume"
+      },
+      "aliases": [],
+      "dexNo": 114,
+      "dexSuffix": "",
+      "rank": 860,
+      "duplicatePriority": 86000,
+      "tableIndex": 653,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "DarkFlameFox",
+      "names": {
+        "zhCN": "紫狐娇",
+        "enUS": "Majex"
+      },
+      "aliases": [],
+      "dexNo": 115,
+      "dexSuffix": "",
+      "rank": 1010,
+      "duplicatePriority": 101000,
+      "tableIndex": 708,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WhiteMoth",
+      "names": {
+        "zhCN": "绸笠蛾",
+        "enUS": "Sibelyx"
+      },
+      "aliases": [],
+      "dexNo": 116,
+      "dexSuffix": "",
+      "rank": 1810,
+      "duplicatePriority": 181000,
+      "tableIndex": 434,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WhiteMoth_Neutral",
+      "names": {
+        "zhCN": "绢笠蛾",
+        "enUS": "Sibelyx Primo"
+      },
+      "aliases": [],
+      "dexNo": 116,
+      "dexSuffix": "B",
+      "rank": 650,
+      "duplicatePriority": 65000,
+      "tableIndex": 435,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GhostBeast",
+      "names": {
+        "zhCN": "噬魂兽",
+        "enUS": "Maraith"
+      },
+      "aliases": [],
+      "dexNo": 117,
+      "dexSuffix": "",
+      "rank": 1710,
+      "duplicatePriority": 171000,
+      "tableIndex": 404,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MushroomDragon",
+      "names": {
+        "zhCN": "菇咚",
+        "enUS": "Shroomer"
+      },
+      "aliases": [],
+      "dexNo": 118,
+      "dexSuffix": "",
+      "rank": 1520,
+      "duplicatePriority": 152000,
+      "tableIndex": 520,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MushroomDragon_Dark",
+      "names": {
+        "zhCN": "菇波",
+        "enUS": "Shroomer Noct"
+      },
+      "aliases": [],
+      "dexNo": 118,
+      "dexSuffix": "B",
+      "rank": 1450,
+      "duplicatePriority": 145000,
+      "tableIndex": 521,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "IceWitch",
+      "names": {
+        "zhCN": "冰姬灵",
+        "enUS": "Icelyn"
+      },
+      "aliases": [],
+      "dexNo": 119,
+      "dexSuffix": "",
+      "rank": 1260,
+      "duplicatePriority": 126000,
+      "tableIndex": 629,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MummyPal",
+      "names": {
+        "zhCN": "缚乃伊",
+        "enUS": "Gildra"
+      },
+      "aliases": [],
+      "dexNo": 120,
+      "dexSuffix": "",
+      "rank": 1170,
+      "duplicatePriority": 117000,
+      "tableIndex": 689,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Umihebi",
+      "names": {
+        "zhCN": "覆海龙",
+        "enUS": "Jormuntide"
+      },
+      "aliases": [],
+      "dexNo": 121,
+      "dexSuffix": "",
+      "rank": 590,
+      "duplicatePriority": 59000,
+      "tableIndex": 379,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Umihebi_Fire",
+      "names": {
+        "zhCN": "腾炎龙",
+        "enUS": "Jormuntide Ignis"
+      },
+      "aliases": [],
+      "dexNo": 121,
+      "dexSuffix": "B",
+      "rank": 170,
+      "duplicatePriority": 17000,
+      "tableIndex": 380,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Suzaku",
+      "names": {
+        "zhCN": "朱雀",
+        "enUS": "Suzaku"
+      },
+      "aliases": [],
+      "dexNo": 122,
+      "dexSuffix": "",
+      "rank": 1200,
+      "duplicatePriority": 120000,
+      "tableIndex": 384,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Suzaku_Water",
+      "names": {
+        "zhCN": "清雀",
+        "enUS": "Suzaku Aqua"
+      },
+      "aliases": [],
+      "dexNo": 122,
+      "dexSuffix": "B",
+      "rank": 740,
+      "duplicatePriority": 74000,
+      "tableIndex": 385,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FeatherOstrich",
+      "names": {
+        "zhCN": "战冠雀",
+        "enUS": "Dazemu"
+      },
+      "aliases": [],
+      "dexNo": 123,
+      "dexSuffix": "",
+      "rank": 2210,
+      "duplicatePriority": 221000,
+      "tableIndex": 530,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SkyDragon",
+      "names": {
+        "zhCN": "天羽龙",
+        "enUS": "Quivern"
+      },
+      "aliases": [],
+      "dexNo": 124,
+      "dexSuffix": "",
+      "rank": 1210,
+      "duplicatePriority": 121000,
+      "tableIndex": 492,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SkyDragon_Grass",
+      "names": {
+        "zhCN": "翠羽龙",
+        "enUS": "Quivern Botan"
+      },
+      "aliases": [],
+      "dexNo": 124,
+      "dexSuffix": "B",
+      "rank": 1300,
+      "duplicatePriority": 130000,
+      "tableIndex": 493,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LeafPrincess",
+      "names": {
+        "zhCN": "春彩娘",
+        "enUS": "Lullu"
+      },
+      "aliases": [],
+      "dexNo": 125,
+      "dexSuffix": "",
+      "rank": 1990,
+      "duplicatePriority": 199000,
+      "tableIndex": 519,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SmallArmadillo",
+      "names": {
+        "zhCN": "球犰",
+        "enUS": "Kikit"
+      },
+      "aliases": [],
+      "dexNo": 126,
+      "dexSuffix": "",
+      "rank": 2310,
+      "duplicatePriority": 231000,
+      "tableIndex": 522,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GuardianDog",
+      "names": {
+        "zhCN": "八云犬",
+        "enUS": "Yakumo"
+      },
+      "aliases": [],
+      "dexNo": 127,
+      "dexSuffix": "",
+      "rank": 2230,
+      "duplicatePriority": 223000,
+      "tableIndex": 528,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SwordCutlassfish",
+      "names": {
+        "zhCN": "鞘刀鱼",
+        "enUS": "Skutlass"
+      },
+      "aliases": [],
+      "dexNo": 128,
+      "dexSuffix": "",
+      "rank": 1420,
+      "duplicatePriority": 142000,
+      "tableIndex": 662,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SwordCutlassfish_Fire",
+      "names": {
+        "zhCN": "炼刃鱼",
+        "enUS": "Skutlass Ignis"
+      },
+      "aliases": [],
+      "dexNo": 128,
+      "dexSuffix": "B",
+      "rank": 1590,
+      "duplicatePriority": 159000,
+      "tableIndex": 663,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "VolcanicMonster",
+      "names": {
+        "zhCN": "熔岩兽",
+        "enUS": "Reptyro"
+      },
+      "aliases": [],
+      "dexNo": 129,
+      "dexSuffix": "",
+      "rank": 1060,
+      "duplicatePriority": 106000,
+      "tableIndex": 402,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "VolcanicMonster_Ice",
+      "names": {
+        "zhCN": "寒霜兽",
+        "enUS": "Reptyro Cryst"
+      },
+      "aliases": [],
+      "dexNo": 129,
+      "dexSuffix": "B",
+      "rank": 600,
+      "duplicatePriority": 60000,
+      "tableIndex": 403,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "NightBlueHorse",
+      "names": {
+        "zhCN": "夜冥驹",
+        "enUS": "Starryon"
+      },
+      "aliases": [],
+      "dexNo": 130,
+      "dexSuffix": "",
+      "rank": 1150,
+      "duplicatePriority": 115000,
+      "tableIndex": 539,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "NightBlueHorse_Neutral",
+      "names": {
+        "zhCN": "日耀驹",
+        "enUS": "Starryon Primo"
+      },
+      "aliases": [],
+      "dexNo": 130,
+      "dexSuffix": "B",
+      "rank": 430,
+      "duplicatePriority": 43000,
+      "tableIndex": 540,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "RockBeast",
+      "names": {
+        "zhCN": "磐峰兽",
+        "enUS": "Pierdon"
+      },
+      "aliases": [],
+      "dexNo": 131,
+      "dexSuffix": "",
+      "rank": 1110,
+      "duplicatePriority": 111000,
+      "tableIndex": 554,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "RockBeast_Ice",
+      "names": {
+        "zhCN": "寒峰兽",
+        "enUS": "Pierdon Cryst"
+      },
+      "aliases": [],
+      "dexNo": 131,
+      "dexSuffix": "B",
+      "rank": 460,
+      "duplicatePriority": 46000,
+      "tableIndex": 555,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WhiteTiger",
+      "names": {
+        "zhCN": "冰棘兽",
+        "enUS": "Cryolinx"
+      },
+      "aliases": [],
+      "dexNo": 132,
+      "dexSuffix": "",
+      "rank": 1040,
+      "duplicatePriority": 104000,
+      "tableIndex": 392,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WhiteTiger_Ground",
+      "names": {
+        "zhCN": "金棘兽",
+        "enUS": "Cryolinx Terra"
+      },
+      "aliases": [],
+      "dexNo": 132,
+      "dexSuffix": "B",
+      "rank": 470,
+      "duplicatePriority": 47000,
+      "tableIndex": 616,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SmallYeti",
+      "names": {
+        "zhCN": "雪墩墩",
+        "enUS": "Snugloo"
+      },
+      "aliases": [],
+      "dexNo": 133,
+      "dexSuffix": "",
+      "rank": 2390,
+      "duplicatePriority": 239000,
+      "tableIndex": 633,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Yeti",
+      "names": {
+        "zhCN": "白绒雪怪",
+        "enUS": "Wumpo"
+      },
+      "aliases": [],
+      "dexNo": 134,
+      "dexSuffix": "",
+      "rank": 830,
+      "duplicatePriority": 83000,
+      "tableIndex": 446,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Yeti_Grass",
+      "names": {
+        "zhCN": "绿苔绒怪",
+        "enUS": "Wumpo Botan"
+      },
+      "aliases": [],
+      "dexNo": 134,
+      "dexSuffix": "B",
+      "rank": 610,
+      "duplicatePriority": 61000,
+      "tableIndex": 447,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CandleGhost",
+      "names": {
+        "zhCN": "恐炬灵",
+        "enUS": "Sootseer"
+      },
+      "aliases": [],
+      "dexNo": 135,
+      "dexSuffix": "",
+      "rank": 980,
+      "duplicatePriority": 98000,
+      "tableIndex": 523,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "VenusFlytrap",
+      "names": {
+        "zhCN": "颚莉丝",
+        "enUS": "Carnibora"
+      },
+      "aliases": [],
+      "dexNo": 136,
+      "dexSuffix": "",
+      "rank": 1700,
+      "duplicatePriority": 170000,
+      "tableIndex": 698,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KingBahamut",
+      "names": {
+        "zhCN": "焰煌",
+        "enUS": "Blazamut"
+      },
+      "aliases": [],
+      "dexNo": 137,
+      "dexSuffix": "",
+      "rank": 410,
+      "duplicatePriority": 41000,
+      "tableIndex": 429,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KingBahamut_Dragon",
+      "names": {
+        "zhCN": "殁殃",
+        "enUS": "Blazamut Ryu"
+      },
+      "aliases": [],
+      "dexNo": 137,
+      "dexSuffix": "B",
+      "rank": 100,
+      "duplicatePriority": 10000,
+      "tableIndex": 430,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassGolem",
+      "names": {
+        "zhCN": "双心岩傀",
+        "enUS": "Dualith"
+      },
+      "aliases": [],
+      "dexNo": 138,
+      "dexSuffix": "",
+      "rank": 510,
+      "duplicatePriority": 51000,
+      "tableIndex": 651,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassGolem_Dark",
+      "names": {
+        "zhCN": "咒心岩傀",
+        "enUS": "Dualith Noct"
+      },
+      "aliases": [],
+      "dexNo": 138,
+      "dexSuffix": "B",
+      "rank": 250,
+      "duplicatePriority": 25000,
+      "tableIndex": 652,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Anubis",
+      "names": {
+        "zhCN": "阿努比斯",
+        "enUS": "Anubis"
+      },
+      "aliases": [],
+      "dexNo": 139,
+      "dexSuffix": "",
+      "rank": 480,
+      "duplicatePriority": 48000,
+      "tableIndex": 349,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "Sekhmet",
+      "names": {
+        "zhCN": "塞赫麦特",
+        "enUS": "Sekhmet"
+      },
+      "aliases": [],
+      "dexNo": 140,
+      "dexSuffix": "",
+      "rank": 870,
+      "duplicatePriority": 87000,
+      "tableIndex": 549,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ScorpionMan",
+      "names": {
+        "zhCN": "蛊刺妖",
+        "enUS": "Prixter"
+      },
+      "aliases": [],
+      "dexNo": 141,
+      "dexSuffix": "",
+      "rank": 1510,
+      "duplicatePriority": 151000,
+      "tableIndex": 524,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ScorpionMan_Electric",
+      "names": {
+        "zhCN": "电针妖",
+        "enUS": "Prixter Lux"
+      },
+      "aliases": [],
+      "dexNo": 141,
+      "dexSuffix": "B",
+      "rank": 850,
+      "duplicatePriority": 85000,
+      "tableIndex": 525,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CubeTurtle",
+      "names": {
+        "zhCN": "重岩龟",
+        "enUS": "Tetroise "
+      },
+      "aliases": [],
+      "dexNo": 142,
+      "dexSuffix": "",
+      "rank": 790,
+      "duplicatePriority": 79000,
+      "tableIndex": 654,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "CubeTurtle_Neutral",
+      "names": {
+        "zhCN": "净岩龟",
+        "enUS": "Tetroise Primo"
+      },
+      "aliases": [],
+      "dexNo": 142,
+      "dexSuffix": "B",
+      "rank": 200,
+      "duplicatePriority": 20000,
+      "tableIndex": 655,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BadCatgirl",
+      "names": {
+        "zhCN": "妮瞅莎",
+        "enUS": "Nyafia"
+      },
+      "aliases": [],
+      "dexNo": 143,
+      "dexSuffix": "",
+      "rank": 1250,
+      "duplicatePriority": 125000,
+      "tableIndex": 25,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MimicDog",
+      "names": {
+        "zhCN": "旺财",
+        "enUS": "Mimog"
+      },
+      "aliases": [],
+      "dexNo": 144,
+      "dexSuffix": "",
+      "rank": 1740,
+      "duplicatePriority": 174000,
+      "tableIndex": 531,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "DarkAlien",
+      "names": {
+        "zhCN": "杰诺贝达",
+        "enUS": "Xenovader"
+      },
+      "aliases": [],
+      "dexNo": 145,
+      "dexSuffix": "",
+      "rank": 1820,
+      "duplicatePriority": 182000,
+      "tableIndex": 532,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "WhiteAlienDragon",
+      "names": {
+        "zhCN": "杰诺路达",
+        "enUS": "Xenogard"
+      },
+      "aliases": [],
+      "dexNo": 146,
+      "dexSuffix": "",
+      "rank": 990,
+      "duplicatePriority": 99000,
+      "tableIndex": 533,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "BlueberryFairy",
+      "names": {
+        "zhCN": "梅莉姆",
+        "enUS": "Prunelia"
+      },
+      "aliases": [],
+      "dexNo": 147,
+      "dexSuffix": "",
+      "rank": 1390,
+      "duplicatePriority": 139000,
+      "tableIndex": 26,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GhostRabbit",
+      "names": {
+        "zhCN": "魅爱莉",
+        "enUS": "Nitemary"
+      },
+      "aliases": [],
+      "dexNo": 148,
+      "dexSuffix": "",
+      "rank": 1230,
+      "duplicatePriority": 123000,
+      "tableIndex": 537,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GhostRabbit_Grass",
+      "names": {
+        "zhCN": "碧艾莉",
+        "enUS": "Nitemary Botan"
+      },
+      "aliases": [],
+      "dexNo": 148,
+      "dexSuffix": "B",
+      "rank": 1320,
+      "duplicatePriority": 132000,
+      "tableIndex": 538,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BlackPuppy",
+      "names": {
+        "zhCN": "墨丸",
+        "enUS": "Smokie"
+      },
+      "aliases": [],
+      "dexNo": 149,
+      "dexSuffix": "",
+      "rank": 1760,
+      "duplicatePriority": 176000,
+      "tableIndex": 542,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BlackPuppy_Ice",
+      "names": {
+        "zhCN": "冬丸",
+        "enUS": "Smokie Cryst"
+      },
+      "aliases": [],
+      "dexNo": 149,
+      "dexSuffix": "B",
+      "rank": 1610,
+      "duplicatePriority": 161000,
+      "tableIndex": 543,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MysteryMask",
+      "names": {
+        "zhCN": "面惧",
+        "enUS": "Omascul"
+      },
+      "aliases": [],
+      "dexNo": 150,
+      "dexSuffix": "",
+      "rank": 1140,
+      "duplicatePriority": 114000,
+      "tableIndex": 547,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "IceNarwhal",
+      "names": {
+        "zhCN": "凉晶鲸",
+        "enUS": "Whalaska"
+      },
+      "aliases": [],
+      "dexNo": 151,
+      "dexSuffix": "",
+      "rank": 710,
+      "duplicatePriority": 71000,
+      "tableIndex": 558,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "IceNarwhal_Fire",
+      "names": {
+        "zhCN": "桃晶鲸",
+        "enUS": "Whalaska Ignis"
+      },
+      "aliases": [],
+      "dexNo": 151,
+      "dexSuffix": "B",
+      "rank": 370,
+      "duplicatePriority": 37000,
+      "tableIndex": 559,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrassRabbitMan",
+      "names": {
+        "zhCN": "踏春兔",
+        "enUS": "Verdash"
+      },
+      "aliases": [],
+      "dexNo": 152,
+      "dexSuffix": "",
+      "rank": 1160,
+      "duplicatePriority": 116000,
+      "tableIndex": 463,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GrimGirl",
+      "names": {
+        "zhCN": "幽恋娜",
+        "enUS": "Splatterina"
+      },
+      "aliases": [],
+      "dexNo": 153,
+      "dexSuffix": "",
+      "rank": 780,
+      "duplicatePriority": 78000,
+      "tableIndex": 551,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GoldenHorse",
+      "names": {
+        "zhCN": "金驰兽",
+        "enUS": "Gildane"
+      },
+      "aliases": [],
+      "dexNo": 154,
+      "dexSuffix": "",
+      "rank": 730,
+      "duplicatePriority": 73000,
+      "tableIndex": 342,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SifuDog",
+      "names": {
+        "zhCN": "汪宗师",
+        "enUS": "Dogen"
+      },
+      "aliases": [],
+      "dexNo": 155,
+      "dexSuffix": "",
+      "rank": 1460,
+      "duplicatePriority": 146000,
+      "tableIndex": 529,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SumoDog",
+      "names": {
+        "zhCN": "力士獒",
+        "enUS": "Bulldosu"
+      },
+      "aliases": [],
+      "dexNo": 156,
+      "dexSuffix": "",
+      "rank": 1190,
+      "duplicatePriority": 119000,
+      "tableIndex": 697,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WhiteDeer",
+      "names": {
+        "zhCN": "净世鹿",
+        "enUS": "Celesdir"
+      },
+      "aliases": [],
+      "dexNo": 157,
+      "dexSuffix": "",
+      "rank": 570,
+      "duplicatePriority": 57000,
+      "tableIndex": 544,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WhiteDeer_Dark",
+      "names": {
+        "zhCN": "织夜鹿",
+        "enUS": "Celesdir Noct"
+      },
+      "aliases": [],
+      "dexNo": 157,
+      "dexSuffix": "B",
+      "rank": 270,
+      "duplicatePriority": 27000,
+      "tableIndex": 545,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BlackMetalDragon",
+      "names": {
+        "zhCN": "魔渊龙",
+        "enUS": "Astegon"
+      },
+      "aliases": [],
+      "dexNo": 158,
+      "dexSuffix": "",
+      "rank": 490,
+      "duplicatePriority": 49000,
+      "tableIndex": 462,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WingGolem",
+      "names": {
+        "zhCN": "泰锋",
+        "enUS": "Knocklem"
+      },
+      "aliases": [],
+      "dexNo": 159,
+      "dexSuffix": "",
+      "rank": 260,
+      "duplicatePriority": 26000,
+      "tableIndex": 526,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WingGolem_Fire",
+      "names": {
+        "zhCN": "丹烽",
+        "enUS": "Knocklem Ignis"
+      },
+      "aliases": [],
+      "dexNo": 159,
+      "dexSuffix": "B",
+      "rank": 210,
+      "duplicatePriority": 21000,
+      "tableIndex": 527,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "WhiteShieldDragon",
+      "names": {
+        "zhCN": "艾基鲁迦",
+        "enUS": "Silvegis"
+      },
+      "aliases": [],
+      "dexNo": 160,
+      "dexSuffix": "",
+      "rank": 560,
+      "duplicatePriority": 56000,
+      "tableIndex": 541,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BlueThunderHorse",
+      "names": {
+        "zhCN": "驭雷马",
+        "enUS": "Azurmane"
+      },
+      "aliases": [],
+      "dexNo": 161,
+      "dexSuffix": "",
+      "rank": 420,
+      "duplicatePriority": 42000,
+      "tableIndex": 553,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LongCat",
+      "names": {
+        "zhCN": "喵璐璐",
+        "enUS": "Valentail"
+      },
+      "aliases": [],
+      "dexNo": 162,
+      "dexSuffix": "",
+      "rank": 1900,
+      "duplicatePriority": 190000,
+      "tableIndex": 656,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ElecSnail",
+      "names": {
+        "zhCN": "电涡蜗",
+        "enUS": "Snock"
+      },
+      "aliases": [],
+      "dexNo": 163,
+      "dexSuffix": "",
+      "rank": 1780,
+      "duplicatePriority": 178000,
+      "tableIndex": 693,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ElecSnail_Ground",
+      "names": {
+        "zhCN": "金涡蜗",
+        "enUS": "Snock Lux"
+      },
+      "aliases": [],
+      "dexNo": 163,
+      "dexSuffix": "B",
+      "rank": 1500,
+      "duplicatePriority": 150000,
+      "tableIndex": 695,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "DandelionGirl",
+      "names": {
+        "zhCN": "蒲蒲飞芽",
+        "enUS": "Souffline"
+      },
+      "aliases": [],
+      "dexNo": 164,
+      "dexSuffix": "",
+      "rank": 2000,
+      "duplicatePriority": 200000,
+      "tableIndex": 703,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "BrownRabbit",
+      "names": {
+        "zhCN": "詹兔曼",
+        "enUS": "Lapiron"
+      },
+      "aliases": [],
+      "dexNo": 165,
+      "dexSuffix": "",
+      "rank": 1680,
+      "duplicatePriority": 168000,
+      "tableIndex": 340,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "HoodGhost",
+      "names": {
+        "zhCN": "兜兜灵",
+        "enUS": "Hoodle"
+      },
+      "aliases": [],
+      "dexNo": 166,
+      "dexSuffix": "",
+      "rank": 1770,
+      "duplicatePriority": 177000,
+      "tableIndex": 548,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ElecLizard",
+      "names": {
+        "zhCN": "电懒懒",
+        "enUS": "Slowatt"
+      },
+      "aliases": [],
+      "dexNo": 167,
+      "dexSuffix": "",
+      "rank": 1750,
+      "duplicatePriority": 175000,
+      "tableIndex": 550,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "OniGhostGirl",
+      "names": {
+        "zhCN": "吓丝妮",
+        "enUS": "Bakemi"
+      },
+      "aliases": [],
+      "dexNo": 168,
+      "dexSuffix": "",
+      "rank": 1540,
+      "duplicatePriority": 154000,
+      "tableIndex": 647,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KingSunfish",
+      "names": {
+        "zhCN": "曼波王",
+        "enUS": "Solmora"
+      },
+      "aliases": [],
+      "dexNo": 169,
+      "dexSuffix": "",
+      "rank": 1370,
+      "duplicatePriority": 137000,
+      "tableIndex": 690,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KingSunfish_Thunder",
+      "names": {
+        "zhCN": "曼波皇",
+        "enUS": "Solmora Lux"
+      },
+      "aliases": [],
+      "dexNo": 169,
+      "dexSuffix": "B",
+      "rank": 1000,
+      "duplicatePriority": 100000,
+      "tableIndex": 691,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SleeveRabbit",
+      "names": {
+        "zhCN": "兔绣袖",
+        "enUS": "Lapure"
+      },
+      "aliases": [],
+      "dexNo": 170,
+      "dexSuffix": "",
+      "rank": 810,
+      "duplicatePriority": 81000,
+      "tableIndex": 711,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GhostDragon",
+      "names": {
+        "zhCN": "灵曦龙",
+        "enUS": "Eidrolon"
+      },
+      "aliases": [],
+      "dexNo": 171,
+      "dexSuffix": "",
+      "rank": 300,
+      "duplicatePriority": 30000,
+      "tableIndex": 721,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "GhostDragon_Fire",
+      "names": {
+        "zhCN": "狱熙龙",
+        "enUS": "Eidrolon Ignis"
+      },
+      "aliases": [],
+      "dexNo": 171,
+      "dexSuffix": "B",
+      "rank": 140,
+      "duplicatePriority": 14000,
+      "tableIndex": 722,
+      "breedChild": false,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ThunderFluffyBird",
+      "names": {
+        "zhCN": "雷云鹫",
+        "enUS": "Dynamoff"
+      },
+      "aliases": [],
+      "dexNo": 172,
+      "dexSuffix": "",
+      "rank": 1400,
+      "duplicatePriority": 140000,
+      "tableIndex": 658,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "RedFlowerBird",
+      "names": {
+        "zhCN": "大红呱",
+        "enUS": "Tropicaw"
+      },
+      "aliases": [],
+      "dexNo": 173,
+      "dexSuffix": "",
+      "rank": 1350,
+      "duplicatePriority": 135000,
+      "tableIndex": 710,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "FoxExorcist",
+      "names": {
+        "zhCN": "昭炎狐",
+        "enUS": "Flaracle"
+      },
+      "aliases": [],
+      "dexNo": 174,
+      "dexSuffix": "",
+      "rank": 390,
+      "duplicatePriority": 39000,
+      "tableIndex": 640,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LotusDragon",
+      "names": {
+        "zhCN": "沁莲龙",
+        "enUS": "Ophydia"
+      },
+      "aliases": [],
+      "dexNo": 175,
+      "dexSuffix": "",
+      "rank": 230,
+      "duplicatePriority": 23000,
+      "tableIndex": 712,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ClownRabbit",
+      "names": {
+        "zhCN": "拉比耶尔",
+        "enUS": "Dupin"
+      },
+      "aliases": [],
+      "dexNo": 176,
+      "dexSuffix": "",
+      "rank": 520,
+      "duplicatePriority": 52000,
+      "tableIndex": 630,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ThiefBird",
+      "names": {
+        "zhCN": "盗影鸦",
+        "enUS": "Roujay"
+      },
+      "aliases": [],
+      "dexNo": 177,
+      "dexSuffix": "",
+      "rank": 530,
+      "duplicatePriority": 53000,
+      "tableIndex": 646,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "SnakeGirl",
+      "names": {
+        "zhCN": "梅杜娜",
+        "enUS": "Venusa"
+      },
+      "aliases": [],
+      "dexNo": 178,
+      "dexSuffix": "",
+      "rank": 970,
+      "duplicatePriority": 97000,
+      "tableIndex": 626,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MushroomLady",
+      "names": {
+        "zhCN": "红菇娘",
+        "enUS": "Mycora"
+      },
+      "aliases": [],
+      "dexNo": 179,
+      "dexSuffix": "",
+      "rank": 760,
+      "duplicatePriority": 76000,
+      "tableIndex": 637,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "LanternButler",
+      "names": {
+        "zhCN": "妖焰灯",
+        "enUS": "Loomen"
+      },
+      "aliases": [],
+      "dexNo": 180,
+      "dexSuffix": "",
+      "rank": 890,
+      "duplicatePriority": 89000,
+      "tableIndex": 696,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MoonChild",
+      "names": {
+        "zhCN": "缀夜星",
+        "enUS": "Wistella"
+      },
+      "aliases": [],
+      "dexNo": 181,
+      "dexSuffix": "",
+      "rank": 1180,
+      "duplicatePriority": 118000,
+      "tableIndex": 659,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "MonochromeQueen",
+      "names": {
+        "zhCN": "墨罗娜",
+        "enUS": "Solenne"
+      },
+      "aliases": [],
+      "dexNo": 182,
+      "dexSuffix": "",
+      "rank": 280,
+      "duplicatePriority": 28000,
+      "tableIndex": 692,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "KabukiMan",
+      "names": {
+        "zhCN": "燎火舞伶",
+        "enUS": "Renjishi"
+      },
+      "aliases": [],
+      "dexNo": 183,
+      "dexSuffix": "",
+      "rank": 290,
+      "duplicatePriority": 29000,
+      "tableIndex": 725,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "DomeArmorDragon",
+      "names": {
+        "zhCN": "磐甲龙",
+        "enUS": "Aegidron"
+      },
+      "aliases": [],
+      "dexNo": 184,
+      "dexSuffix": "",
+      "rank": 30,
+      "duplicatePriority": 3000,
+      "tableIndex": 726,
+      "breedChild": true,
+      "tags": [],
+      "difficulty": 0
+    },
+    {
+      "id": "ElecPanda",
+      "names": {
+        "zhCN": "暴电熊",
+        "enUS": "Grizzbolt"
+      },
+      "aliases": [],
+      "dexNo": 185,
+      "dexSuffix": "",
+      "rank": 1020,
+      "duplicatePriority": 102000,
+      "tableIndex": 361,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "LilyQueen",
+      "names": {
+        "zhCN": "百合女王",
+        "enUS": "Lyleen"
+      },
+      "aliases": [],
+      "dexNo": 186,
+      "dexSuffix": "",
+      "rank": 240,
+      "duplicatePriority": 24000,
+      "tableIndex": 451,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "LilyQueen_Dark",
+      "names": {
+        "zhCN": "黑月女王 ",
+        "enUS": "Lyleen Noct"
+      },
+      "aliases": [],
+      "dexNo": 186,
+      "dexSuffix": "B",
+      "rank": 220,
+      "duplicatePriority": 22000,
+      "tableIndex": 452,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "ThunderDragonMan",
+      "names": {
+        "zhCN": "波鲁杰克斯",
+        "enUS": "Orserk"
+      },
+      "aliases": [],
+      "dexNo": 187,
+      "dexSuffix": "",
+      "rank": 120,
+      "duplicatePriority": 12000,
+      "tableIndex": 508,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "Horus",
+      "names": {
+        "zhCN": "荷鲁斯",
+        "enUS": "Faleris"
+      },
+      "aliases": [],
+      "dexNo": 188,
+      "dexSuffix": "",
+      "rank": 500,
+      "duplicatePriority": 50000,
+      "tableIndex": 428,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "Horus_Water",
+      "names": {
+        "zhCN": "伊西斯",
+        "enUS": "Faleris Aqua"
+      },
+      "aliases": [],
+      "dexNo": 188,
+      "dexSuffix": "B",
+      "rank": 450,
+      "duplicatePriority": 45000,
+      "tableIndex": 618,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "BlackGriffon",
+      "names": {
+        "zhCN": "异构格里芬",
+        "enUS": "Shadowbeak"
+      },
+      "aliases": [],
+      "dexNo": 189,
+      "dexSuffix": "",
+      "rank": 550,
+      "duplicatePriority": 55000,
+      "tableIndex": 433,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "MoonQueen",
+      "names": {
+        "zhCN": "辉月伊",
+        "enUS": "Selyne"
+      },
+      "aliases": [],
+      "dexNo": 190,
+      "dexSuffix": "",
+      "rank": 360,
+      "duplicatePriority": 36000,
+      "tableIndex": 516,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "SnowTigerBeastman",
+      "names": {
+        "zhCN": "霜牙王",
+        "enUS": "Bastigor"
+      },
+      "aliases": [],
+      "dexNo": 191,
+      "dexSuffix": "",
+      "rank": 50,
+      "duplicatePriority": 5000,
+      "tableIndex": 619,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "BlueSkyDragon",
+      "names": {
+        "zhCN": "霄龙",
+        "enUS": "Shaolong"
+      },
+      "aliases": [],
+      "dexNo": 192,
+      "dexSuffix": "",
+      "rank": 40,
+      "duplicatePriority": 4000,
+      "tableIndex": 713,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "Mothman",
+      "names": {
+        "zhCN": "暮尘蛾",
+        "enUS": "Silvance"
+      },
+      "aliases": [],
+      "dexNo": 193,
+      "dexSuffix": "",
+      "rank": 80,
+      "duplicatePriority": 8000,
+      "tableIndex": 720,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "FlowerPrince",
+      "names": {
+        "zhCN": "夜蔓爵",
+        "enUS": "Dandilord"
+      },
+      "aliases": [],
+      "dexNo": 194,
+      "dexSuffix": "",
+      "rank": 60,
+      "duplicatePriority": 6000,
+      "tableIndex": 723,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "NightLady",
+      "names": {
+        "zhCN": "贝菈诺娃",
+        "enUS": "Bellanoir"
+      },
+      "aliases": [],
+      "dexNo": 195,
+      "dexSuffix": "",
+      "rank": 620,
+      "duplicatePriority": 62000,
+      "tableIndex": 514,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "NightLady_Dark",
+      "names": {
+        "zhCN": "贝菈露洁",
+        "enUS": "Bellanoir Libero"
+      },
+      "aliases": [],
+      "dexNo": 195,
+      "dexSuffix": "B",
+      "rank": 130,
+      "duplicatePriority": 13000,
+      "tableIndex": 515,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "DarkMechaDragon",
+      "names": {
+        "zhCN": "杰诺多兰",
+        "enUS": "Xenolord"
+      },
+      "aliases": [],
+      "dexNo": 196,
+      "dexSuffix": "",
+      "rank": 400,
+      "duplicatePriority": 40000,
+      "tableIndex": 536,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "LegendDeer",
+      "names": {
+        "zhCN": "默世鹿",
+        "enUS": "Hartalis"
+      },
+      "aliases": [],
+      "dexNo": 197,
+      "dexSuffix": "",
+      "rank": 90,
+      "duplicatePriority": 9000,
+      "tableIndex": 631,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "SaintCentaur",
+      "names": {
+        "zhCN": "圣光骑士",
+        "enUS": "Paladius"
+      },
+      "aliases": [],
+      "dexNo": 198,
+      "dexSuffix": "",
+      "rank": 180,
+      "duplicatePriority": 18000,
+      "tableIndex": 486,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "BlackCentaur",
+      "names": {
+        "zhCN": "混沌骑士",
+        "enUS": "Necromus"
+      },
+      "aliases": [],
+      "dexNo": 199,
+      "dexSuffix": "",
+      "rank": 190,
+      "duplicatePriority": 19000,
+      "tableIndex": 501,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "IceHorse",
+      "names": {
+        "zhCN": "唤冬兽",
+        "enUS": "Frostallion"
+      },
+      "aliases": [],
+      "dexNo": 200,
+      "dexSuffix": "",
+      "rank": 150,
+      "duplicatePriority": 15000,
+      "tableIndex": 421,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "IceHorse_Dark",
+      "names": {
+        "zhCN": "唤夜兽",
+        "enUS": "Frostallion Noct"
+      },
+      "aliases": [],
+      "dexNo": 200,
+      "dexSuffix": "B",
+      "rank": 110,
+      "duplicatePriority": 11000,
+      "tableIndex": 422,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "PoseidonOrca",
+      "names": {
+        "zhCN": "海皇鲸",
+        "enUS": "Neptilius"
+      },
+      "aliases": [],
+      "dexNo": 201,
+      "dexSuffix": "",
+      "rank": 160,
+      "duplicatePriority": 16000,
+      "tableIndex": 661,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "JetDragon",
+      "names": {
+        "zhCN": "空涡龙",
+        "enUS": "Jetragon"
+      },
+      "aliases": [],
+      "dexNo": 202,
+      "dexSuffix": "",
+      "rank": 70,
+      "duplicatePriority": 7000,
+      "tableIndex": 465,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "KingWhale",
+      "names": {
+        "zhCN": "奥沧鲸",
+        "enUS": "Panthalus"
+      },
+      "aliases": [],
+      "dexNo": 203,
+      "dexSuffix": "",
+      "rank": 20,
+      "duplicatePriority": 2000,
+      "tableIndex": 546,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "WorldTreeDragon",
+      "names": {
+        "zhCN": "枯星龙",
+        "enUS": "Astralym"
+      },
+      "aliases": [],
+      "dexNo": 204,
+      "dexSuffix": "",
+      "rank": 10,
+      "duplicatePriority": 1000,
+      "tableIndex": 724,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster001",
+      "names": {
+        "zhCN": "绿史莱姆",
+        "enUS": "Green Slime"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 664,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster001_Blue",
+      "names": {
+        "zhCN": "蓝史莱姆",
+        "enUS": "Blue Slime"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 665,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster001_Red",
+      "names": {
+        "zhCN": "红史莱姆",
+        "enUS": "Red Slime"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 666,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster001_Purple",
+      "names": {
+        "zhCN": "紫史莱姆",
+        "enUS": "Purple Slime"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 667,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster001_Pink",
+      "names": {
+        "zhCN": "夜明史莱姆",
+        "enUS": "Illuminant Slime"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 668,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster001_Rainbow",
+      "names": {
+        "zhCN": "彩虹史莱姆",
+        "enUS": "Rainbow Slime"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 669,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster002",
+      "names": {
+        "zhCN": "附魔剑",
+        "enUS": "Enchanted Sword"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 670,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster003",
+      "names": {
+        "zhCN": "洞穴蝙蝠",
+        "enUS": "Cave Bat"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 671,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaMonster003_Purple",
+      "names": {
+        "zhCN": "夜明蝙蝠",
+        "enUS": "Illuminant Bat"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 672,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaBoss001",
+      "names": {
+        "zhCN": "克苏鲁之眼",
+        "enUS": "Eye of Cthulhu"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 673,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    },
+    {
+      "id": "YakushimaBoss001_Small",
+      "names": {
+        "zhCN": "恶魔眼",
+        "enUS": "Demon Eye"
+      },
+      "aliases": [],
+      "dexNo": -1,
+      "dexSuffix": "",
+      "rank": 3100,
+      "duplicatePriority": 310000,
+      "tableIndex": 675,
+      "breedChild": false,
+      "tags": [
+        "legendary"
+      ],
+      "difficulty": 0
+    }
+  ],
+  "specialCombinations": [
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster001",
+      "child": "YakushimaMonster001"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster001_Blue",
+      "child": "YakushimaMonster001_Blue"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster001_Red",
+      "child": "YakushimaMonster001_Red"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster001_Purple",
+      "child": "YakushimaMonster001_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster001_Pink",
+      "child": "YakushimaMonster001_Pink"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster001_Rainbow",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster002",
+      "child": "YakushimaMonster002"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster003",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster001",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaMonster001_Blue",
+      "child": "YakushimaMonster001_Blue"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaMonster001_Red",
+      "child": "YakushimaMonster001_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaMonster001_Purple",
+      "child": "YakushimaMonster001_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaMonster001_Pink",
+      "child": "YakushimaMonster001_Pink"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaMonster001_Rainbow",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaMonster002",
+      "child": "YakushimaMonster002"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaMonster003",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster001_Blue",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaMonster001_Red",
+      "child": "YakushimaMonster001_Red"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaMonster001_Purple",
+      "child": "YakushimaMonster001_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaMonster001_Pink",
+      "child": "YakushimaMonster001_Pink"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaMonster001_Rainbow",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaMonster002",
+      "child": "YakushimaMonster002"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaMonster003",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster001_Red",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaMonster001_Purple",
+      "parentB": "YakushimaMonster001_Purple",
+      "child": "YakushimaMonster001_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster001_Purple",
+      "parentB": "YakushimaMonster001_Pink",
+      "child": "YakushimaMonster001_Pink"
+    },
+    {
+      "parentA": "YakushimaMonster001_Purple",
+      "parentB": "YakushimaMonster001_Rainbow",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Purple",
+      "parentB": "YakushimaMonster002",
+      "child": "YakushimaMonster002"
+    },
+    {
+      "parentA": "YakushimaMonster001_Purple",
+      "parentB": "YakushimaMonster003",
+      "child": "YakushimaMonster003_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster001_Purple",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster003_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster001_Purple",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster001_Purple",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaMonster001_Pink",
+      "parentB": "YakushimaMonster001_Pink",
+      "child": "YakushimaMonster001_Pink"
+    },
+    {
+      "parentA": "YakushimaMonster001_Pink",
+      "parentB": "YakushimaMonster001_Rainbow",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Pink",
+      "parentB": "YakushimaMonster002",
+      "child": "YakushimaMonster002"
+    },
+    {
+      "parentA": "YakushimaMonster001_Pink",
+      "parentB": "YakushimaMonster003",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Pink",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Pink",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster001_Pink",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaMonster001_Rainbow",
+      "parentB": "YakushimaMonster001_Rainbow",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Rainbow",
+      "parentB": "YakushimaMonster002",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Rainbow",
+      "parentB": "YakushimaMonster003",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Rainbow",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster001_Rainbow"
+    },
+    {
+      "parentA": "YakushimaMonster001_Rainbow",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster001_Rainbow",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaMonster002",
+      "parentB": "YakushimaMonster002",
+      "child": "YakushimaMonster002"
+    },
+    {
+      "parentA": "YakushimaMonster002",
+      "parentB": "YakushimaMonster003",
+      "child": "YakushimaMonster002"
+    },
+    {
+      "parentA": "YakushimaMonster002",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster002"
+    },
+    {
+      "parentA": "YakushimaMonster002",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster002",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaMonster003",
+      "parentB": "YakushimaMonster003",
+      "child": "YakushimaMonster003"
+    },
+    {
+      "parentA": "YakushimaMonster003",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster003_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster003",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster003",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaMonster003_Purple",
+      "parentB": "YakushimaMonster003_Purple",
+      "child": "YakushimaMonster003_Purple"
+    },
+    {
+      "parentA": "YakushimaMonster003_Purple",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaMonster003_Purple",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "YakushimaBoss001",
+      "parentB": "YakushimaBoss001",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaBoss001",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001"
+    },
+    {
+      "parentA": "YakushimaBoss001_Small",
+      "parentB": "YakushimaBoss001_Small",
+      "child": "YakushimaBoss001_Small"
+    },
+    {
+      "parentA": "BluePlatypus",
+      "parentB": "LavaGirl",
+      "child": "BluePlatypus_Fire"
+    },
+    {
+      "parentA": "BluePlatypus_Fire",
+      "parentB": "BluePlatypus_Fire",
+      "child": "BluePlatypus_Fire"
+    },
+    {
+      "parentA": "FlyingManta",
+      "parentB": "Kirin",
+      "child": "FlyingManta_Thunder"
+    },
+    {
+      "parentA": "FlyingManta_Thunder",
+      "parentB": "FlyingManta_Thunder",
+      "child": "FlyingManta_Thunder"
+    },
+    {
+      "parentA": "KendoFrog",
+      "parentB": "Ronin_Dark",
+      "child": "KendoFrog_Dark"
+    },
+    {
+      "parentA": "KendoFrog_Dark",
+      "parentB": "KendoFrog_Dark",
+      "child": "KendoFrog_Dark"
+    },
+    {
+      "parentA": "Hedgehog",
+      "parentB": "Penguin",
+      "child": "Hedgehog_Ice"
+    },
+    {
+      "parentA": "Hedgehog_Ice",
+      "parentB": "Hedgehog_Ice",
+      "child": "Hedgehog_Ice"
+    },
+    {
+      "parentA": "Penguin",
+      "parentB": "ElecCat",
+      "child": "Penguin_Electric"
+    },
+    {
+      "parentA": "Penguin_Electric",
+      "parentB": "Penguin_Electric",
+      "child": "Penguin_Electric"
+    },
+    {
+      "parentA": "CaptainPenguin",
+      "parentB": "ThunderDog",
+      "child": "CaptainPenguin_Black"
+    },
+    {
+      "parentA": "CaptainPenguin_Black",
+      "parentB": "CaptainPenguin_Black",
+      "child": "CaptainPenguin_Black"
+    },
+    {
+      "parentA": "KingAlpaca",
+      "parentB": "IceDeer",
+      "child": "KingAlpaca_Ice"
+    },
+    {
+      "parentA": "KingAlpaca_Ice",
+      "parentB": "KingAlpaca_Ice",
+      "child": "KingAlpaca_Ice"
+    },
+    {
+      "parentA": "Monkey",
+      "parentB": "LavaGirl",
+      "child": "Monkey_Fire"
+    },
+    {
+      "parentA": "Monkey_Fire",
+      "parentB": "Monkey_Fire",
+      "child": "Monkey_Fire"
+    },
+    {
+      "parentA": "Bastet",
+      "parentB": "Penguin",
+      "child": "Bastet_Ice"
+    },
+    {
+      "parentA": "Bastet_Ice",
+      "parentB": "Bastet_Ice",
+      "child": "Bastet_Ice"
+    },
+    {
+      "parentA": "Kitsunebi",
+      "parentB": "IceFox",
+      "child": "Kitsunebi_Ice"
+    },
+    {
+      "parentA": "Kitsunebi_Ice",
+      "parentB": "Kitsunebi_Ice",
+      "child": "Kitsunebi_Ice"
+    },
+    {
+      "parentA": "NegativeOctopus",
+      "parentB": "PinkRabbit",
+      "child": "NegativeOctopus_Neutral"
+    },
+    {
+      "parentA": "NegativeOctopus_Neutral",
+      "parentB": "NegativeOctopus_Neutral",
+      "child": "NegativeOctopus_Neutral"
+    },
+    {
+      "parentA": "Deer",
+      "parentB": "WindChimes",
+      "child": "Deer_Ground"
+    },
+    {
+      "parentA": "Deer_Ground",
+      "parentB": "Deer_Ground",
+      "child": "Deer_Ground"
+    },
+    {
+      "parentA": "BerryGoat",
+      "parentB": "PurpleSpider",
+      "child": "BerryGoat_Dark"
+    },
+    {
+      "parentA": "BerryGoat_Dark",
+      "parentB": "BerryGoat_Dark",
+      "child": "BerryGoat_Dark"
+    },
+    {
+      "parentA": "TentacleTurtle",
+      "parentB": "DrillGame",
+      "child": "TentacleTurtle_Ground"
+    },
+    {
+      "parentA": "TentacleTurtle_Ground",
+      "parentB": "TentacleTurtle_Ground",
+      "child": "TentacleTurtle_Ground"
+    },
+    {
+      "parentA": "WindChimes",
+      "parentB": "MopBaby",
+      "child": "WindChimes_Ice"
+    },
+    {
+      "parentA": "WindChimes_Ice",
+      "parentB": "WindChimes_Ice",
+      "child": "WindChimes_Ice"
+    },
+    {
+      "parentA": "SweetsSheep",
+      "parentB": "SmallArmadillo",
+      "child": "SweetsSheep_Ground"
+    },
+    {
+      "parentA": "SweetsSheep_Ground",
+      "parentB": "SweetsSheep_Ground",
+      "child": "SweetsSheep_Ground"
+    },
+    {
+      "parentA": "BlueDragon",
+      "parentB": "SnowPeafowl",
+      "child": "BlueDragon_Ice"
+    },
+    {
+      "parentA": "BlueDragon_Ice",
+      "parentB": "BlueDragon_Ice",
+      "child": "BlueDragon_Ice"
+    },
+    {
+      "parentA": "PinkRabbit",
+      "parentB": "LittleBriarRose",
+      "child": "PinkRabbit_Grass"
+    },
+    {
+      "parentA": "PinkRabbit_Grass",
+      "parentB": "PinkRabbit_Grass",
+      "child": "PinkRabbit_Grass"
+    },
+    {
+      "parentA": "OctopusGirl",
+      "parentB": "LongCat",
+      "child": "OctopusGirl_Neutral"
+    },
+    {
+      "parentA": "OctopusGirl_Neutral",
+      "parentB": "OctopusGirl_Neutral",
+      "child": "OctopusGirl_Neutral"
+    },
+    {
+      "parentA": "Kirin",
+      "parentB": "SnowPeafowl",
+      "child": "Kirin_Ice"
+    },
+    {
+      "parentA": "Kirin_Ice",
+      "parentB": "Kirin_Ice",
+      "child": "Kirin_Ice"
+    },
+    {
+      "parentA": "SharkKid",
+      "parentB": "FlameBambi",
+      "child": "SharkKid_Fire"
+    },
+    {
+      "parentA": "SharkKid_Fire",
+      "parentB": "SharkKid_Fire",
+      "child": "SharkKid_Fire"
+    },
+    {
+      "parentA": "Werewolf",
+      "parentB": "MopKing",
+      "child": "Werewolf_Ice"
+    },
+    {
+      "parentA": "Werewolf_Ice",
+      "parentB": "Werewolf_Ice",
+      "child": "Werewolf_Ice"
+    },
+    {
+      "parentA": "FairyDragon",
+      "parentB": "Serpent",
+      "child": "FairyDragon_Water"
+    },
+    {
+      "parentA": "FairyDragon_Water",
+      "parentB": "FairyDragon_Water",
+      "child": "FairyDragon_Water"
+    },
+    {
+      "parentA": "BirdDragon",
+      "parentB": "IceFox",
+      "child": "BirdDragon_Ice"
+    },
+    {
+      "parentA": "BirdDragon_Ice",
+      "parentB": "BirdDragon_Ice",
+      "child": "BirdDragon_Ice"
+    },
+    {
+      "parentA": "IceSeal",
+      "parentB": "Serpent_Ground",
+      "child": "IceSeal_Ground"
+    },
+    {
+      "parentA": "IceSeal_Ground",
+      "parentB": "IceSeal_Ground",
+      "child": "IceSeal_Ground"
+    },
+    {
+      "parentA": "LizardMan",
+      "parentB": "LavaGirl",
+      "child": "LizardMan_Fire"
+    },
+    {
+      "parentA": "LizardMan_Fire",
+      "parentB": "LizardMan_Fire",
+      "child": "LizardMan_Fire"
+    },
+    {
+      "parentA": "Gorilla",
+      "parentB": "SmallArmadillo",
+      "child": "Gorilla_Ground"
+    },
+    {
+      "parentA": "Gorilla_Ground",
+      "parentB": "Gorilla_Ground",
+      "child": "Gorilla_Ground"
+    },
+    {
+      "parentA": "Serpent",
+      "parentB": "LazyCatfish",
+      "child": "Serpent_Ground"
+    },
+    {
+      "parentA": "Serpent_Ground",
+      "parentB": "Serpent_Ground",
+      "child": "Serpent_Ground"
+    },
+    {
+      "parentA": "RobinHood",
+      "parentB": "CuteMole",
+      "child": "RobinHood_Ground"
+    },
+    {
+      "parentA": "RobinHood_Ground",
+      "parentB": "RobinHood_Ground",
+      "child": "RobinHood_Ground"
+    },
+    {
+      "parentA": "FoxMage_Dark",
+      "parentB": "FoxMage_Dark",
+      "child": "FoxMage_Dark"
+    },
+    {
+      "parentA": "CatMage",
+      "parentB": "FoxMage",
+      "child": "FoxMage_Dark",
+      "parentAGender": "male",
+      "parentBGender": "female"
+    },
+    {
+      "parentA": "CatMage",
+      "parentB": "FoxMage",
+      "child": "CatMage_Fire",
+      "parentAGender": "female",
+      "parentBGender": "male"
+    },
+    {
+      "parentA": "CatMage_Fire",
+      "parentB": "CatMage_Fire",
+      "child": "CatMage_Fire"
+    },
+    {
+      "parentA": "HadesBird",
+      "parentB": "ThunderBird",
+      "child": "HadesBird_Electric"
+    },
+    {
+      "parentA": "HadesBird_Electric",
+      "parentB": "HadesBird_Electric",
+      "child": "HadesBird_Electric"
+    },
+    {
+      "parentA": "GrassMinotaur",
+      "parentB": "RockBeast_Ice",
+      "child": "GrassMinotaur_Ice"
+    },
+    {
+      "parentA": "GrassMinotaur_Ice",
+      "parentB": "GrassMinotaur_Ice",
+      "child": "GrassMinotaur_Ice"
+    },
+    {
+      "parentA": "FengyunDeeper",
+      "parentB": "BlueThunderHorse",
+      "child": "FengyunDeeper_Electric"
+    },
+    {
+      "parentA": "FengyunDeeper_Electric",
+      "parentB": "FengyunDeeper_Electric",
+      "child": "FengyunDeeper_Electric"
+    },
+    {
+      "parentA": "FlowerDinosaur",
+      "parentB": "ThunderDog",
+      "child": "FlowerDinosaur_Electric"
+    },
+    {
+      "parentA": "FlowerDinosaur_Electric",
+      "parentB": "FlowerDinosaur_Electric",
+      "child": "FlowerDinosaur_Electric"
+    },
+    {
+      "parentA": "Ronin",
+      "parentB": "CandleGhost",
+      "child": "Ronin_Dark"
+    },
+    {
+      "parentA": "Ronin_Dark",
+      "parentB": "Ronin_Dark",
+      "child": "Ronin_Dark"
+    },
+    {
+      "parentA": "GrassMammoth",
+      "parentB": "Yeti",
+      "child": "GrassMammoth_Ice"
+    },
+    {
+      "parentA": "GrassMammoth_Ice",
+      "parentB": "GrassMammoth_Ice",
+      "child": "GrassMammoth_Ice"
+    },
+    {
+      "parentA": "StuffedShark",
+      "parentB": "SharkKid_Fire",
+      "child": "StuffedShark_Fire"
+    },
+    {
+      "parentA": "StuffedShark_Fire",
+      "parentB": "StuffedShark_Fire",
+      "child": "StuffedShark_Fire"
+    },
+    {
+      "parentA": "FlowerDoll",
+      "parentB": "Ronin",
+      "child": "FlowerDoll_Fire"
+    },
+    {
+      "parentA": "FlowerDoll_Fire",
+      "parentB": "FlowerDoll_Fire",
+      "child": "FlowerDoll_Fire"
+    },
+    {
+      "parentA": "Baphomet",
+      "parentB": "GhostBeast",
+      "child": "Baphomet_Dark"
+    },
+    {
+      "parentA": "Baphomet_Dark",
+      "parentB": "Baphomet_Dark",
+      "child": "Baphomet_Dark"
+    },
+    {
+      "parentA": "RaijinDaughter",
+      "parentB": "MysteryMask",
+      "child": "RaijinDaughter_Water"
+    },
+    {
+      "parentA": "RaijinDaughter_Water",
+      "parentB": "RaijinDaughter_Water",
+      "child": "RaijinDaughter_Water"
+    },
+    {
+      "parentA": "FireKirin",
+      "parentB": "CatMage",
+      "child": "FireKirin_Dark"
+    },
+    {
+      "parentA": "FireKirin_Dark",
+      "parentB": "FireKirin_Dark",
+      "child": "FireKirin_Dark"
+    },
+    {
+      "parentA": "LazyDragon",
+      "parentB": "ElecCat",
+      "child": "LazyDragon_Electric"
+    },
+    {
+      "parentA": "LazyDragon_Electric",
+      "parentB": "LazyDragon_Electric",
+      "child": "LazyDragon_Electric"
+    },
+    {
+      "parentA": "ThunderBird",
+      "parentB": "SnowPeafowl",
+      "child": "ThunderBird_Ice"
+    },
+    {
+      "parentA": "ThunderBird_Ice",
+      "parentB": "ThunderBird_Ice",
+      "child": "ThunderBird_Ice"
+    },
+    {
+      "parentA": "GhostAnglerfish",
+      "parentB": "CandleGhost",
+      "child": "GhostAnglerfish_Fire"
+    },
+    {
+      "parentA": "GhostAnglerfish_Fire",
+      "parentB": "GhostAnglerfish_Fire",
+      "child": "GhostAnglerfish_Fire"
+    },
+    {
+      "parentA": "ThunderDog",
+      "parentB": "IceFox",
+      "child": "ThunderDog_Ice"
+    },
+    {
+      "parentA": "ThunderDog_Ice",
+      "parentB": "ThunderDog_Ice",
+      "child": "ThunderDog_Ice"
+    },
+    {
+      "parentA": "DarkScorpion",
+      "parentB": "WingGolem",
+      "child": "DarkScorpion_Ground"
+    },
+    {
+      "parentA": "DarkScorpion_Ground",
+      "parentB": "DarkScorpion_Ground",
+      "child": "DarkScorpion_Ground"
+    },
+    {
+      "parentA": "CactusDoll",
+      "parentB": "BlueberryFairy",
+      "child": "CactusDoll_Dark"
+    },
+    {
+      "parentA": "CactusDoll_Dark",
+      "parentB": "CactusDoll_Dark",
+      "child": "CactusDoll_Dark"
+    },
+    {
+      "parentA": "GrassPanda",
+      "parentB": "ElecPanda",
+      "child": "GrassPanda_Electric"
+    },
+    {
+      "parentA": "GrassPanda_Electric",
+      "parentB": "GrassPanda_Electric",
+      "child": "GrassPanda_Electric"
+    },
+    {
+      "parentA": "WeaselDragon",
+      "parentB": "FlameBuffalo",
+      "child": "WeaselDragon_Fire"
+    },
+    {
+      "parentA": "WeaselDragon_Fire",
+      "parentB": "WeaselDragon_Fire",
+      "child": "WeaselDragon_Fire"
+    },
+    {
+      "parentA": "VolcanoDragon",
+      "parentB": "VolcanicMonster_Ice",
+      "child": "VolcanoDragon_Ice"
+    },
+    {
+      "parentA": "VolcanoDragon_Ice",
+      "parentB": "VolcanoDragon_Ice",
+      "child": "VolcanoDragon_Ice"
+    },
+    {
+      "parentA": "SakuraSaurus",
+      "parentB": "BluePlatypus",
+      "child": "SakuraSaurus_Water"
+    },
+    {
+      "parentA": "SakuraSaurus_Water",
+      "parentB": "SakuraSaurus_Water",
+      "child": "SakuraSaurus_Water"
+    },
+    {
+      "parentA": "LazyCatfish",
+      "parentB": "Deer_Ground",
+      "child": "LazyCatfish_Gold"
+    },
+    {
+      "parentA": "LazyCatfish_Gold",
+      "parentB": "LazyCatfish_Gold",
+      "child": "LazyCatfish_Gold"
+    },
+    {
+      "parentA": "AmaterasuWolf",
+      "parentB": "BadCatgirl",
+      "child": "AmaterasuWolf_Dark"
+    },
+    {
+      "parentA": "AmaterasuWolf_Dark",
+      "parentB": "AmaterasuWolf_Dark",
+      "child": "AmaterasuWolf_Dark"
+    },
+    {
+      "parentA": "Manticore",
+      "parentB": "CatVampire",
+      "child": "Manticore_Dark"
+    },
+    {
+      "parentA": "Manticore_Dark",
+      "parentB": "Manticore_Dark",
+      "child": "Manticore_Dark"
+    },
+    {
+      "parentA": "HerculesBeetle",
+      "parentB": "DrillGame",
+      "child": "HerculesBeetle_Ground"
+    },
+    {
+      "parentA": "HerculesBeetle_Ground",
+      "parentB": "HerculesBeetle_Ground",
+      "child": "HerculesBeetle_Ground"
+    },
+    {
+      "parentA": "WhiteMoth",
+      "parentB": "SleeveRabbit",
+      "child": "WhiteMoth_Neutral"
+    },
+    {
+      "parentA": "WhiteMoth_Neutral",
+      "parentB": "WhiteMoth_Neutral",
+      "child": "WhiteMoth_Neutral"
+    },
+    {
+      "parentA": "Umihebi",
+      "parentB": "Manticore",
+      "child": "Umihebi_Fire"
+    },
+    {
+      "parentA": "Umihebi_Fire",
+      "parentB": "Umihebi_Fire",
+      "child": "Umihebi_Fire"
+    },
+    {
+      "parentA": "Suzaku",
+      "parentB": "Umihebi",
+      "child": "Suzaku_Water"
+    },
+    {
+      "parentA": "Suzaku_Water",
+      "parentB": "Suzaku_Water",
+      "child": "Suzaku_Water"
+    },
+    {
+      "parentA": "SkyDragon",
+      "parentB": "LeafPrincess",
+      "child": "SkyDragon_Grass"
+    },
+    {
+      "parentA": "SkyDragon_Grass",
+      "parentB": "SkyDragon_Grass",
+      "child": "SkyDragon_Grass"
+    },
+    {
+      "parentA": "SwordCutlassfish",
+      "parentB": "SharkKid_Fire",
+      "child": "SwordCutlassfish_Fire"
+    },
+    {
+      "parentA": "SwordCutlassfish_Fire",
+      "parentB": "SwordCutlassfish_Fire",
+      "child": "SwordCutlassfish_Fire"
+    },
+    {
+      "parentA": "VolcanicMonster",
+      "parentB": "IceFox",
+      "child": "VolcanicMonster_Ice"
+    },
+    {
+      "parentA": "VolcanicMonster_Ice",
+      "parentB": "VolcanicMonster_Ice",
+      "child": "VolcanicMonster_Ice"
+    },
+    {
+      "parentA": "NightBlueHorse",
+      "parentB": "WhiteDeer",
+      "child": "NightBlueHorse_Neutral"
+    },
+    {
+      "parentA": "NightBlueHorse_Neutral",
+      "parentB": "NightBlueHorse_Neutral",
+      "child": "NightBlueHorse_Neutral"
+    },
+    {
+      "parentA": "RockBeast",
+      "parentB": "Yeti",
+      "child": "RockBeast_Ice"
+    },
+    {
+      "parentA": "RockBeast_Ice",
+      "parentB": "RockBeast_Ice",
+      "child": "RockBeast_Ice"
+    },
+    {
+      "parentA": "WhiteTiger",
+      "parentB": "FeatherOstrich",
+      "child": "WhiteTiger_Ground"
+    },
+    {
+      "parentA": "WhiteTiger_Ground",
+      "parentB": "WhiteTiger_Ground",
+      "child": "WhiteTiger_Ground"
+    },
+    {
+      "parentA": "KingBahamut_Dragon",
+      "parentB": "KingBahamut_Dragon",
+      "child": "KingBahamut_Dragon"
+    },
+    {
+      "parentA": "GrassGolem",
+      "parentB": "CandleGhost",
+      "child": "GrassGolem_Dark"
+    },
+    {
+      "parentA": "GrassGolem_Dark",
+      "parentB": "GrassGolem_Dark",
+      "child": "GrassGolem_Dark"
+    },
+    {
+      "parentA": "ScorpionMan",
+      "parentB": "HadesBird_Electric",
+      "child": "ScorpionMan_Electric"
+    },
+    {
+      "parentA": "ScorpionMan_Electric",
+      "parentB": "ScorpionMan_Electric",
+      "child": "ScorpionMan_Electric"
+    },
+    {
+      "parentA": "CubeTurtle",
+      "parentB": "WhiteDeer",
+      "child": "CubeTurtle_Neutral"
+    },
+    {
+      "parentA": "CubeTurtle_Neutral",
+      "parentB": "CubeTurtle_Neutral",
+      "child": "CubeTurtle_Neutral"
+    },
+    {
+      "parentA": "MimicDog",
+      "parentB": "MimicDog",
+      "child": "MimicDog"
+    },
+    {
+      "parentA": "DarkAlien",
+      "parentB": "DarkAlien",
+      "child": "DarkAlien"
+    },
+    {
+      "parentA": "WhiteAlienDragon",
+      "parentB": "WhiteAlienDragon",
+      "child": "WhiteAlienDragon"
+    },
+    {
+      "parentA": "GhostRabbit",
+      "parentB": "FlowerDoll",
+      "child": "GhostRabbit_Grass"
+    },
+    {
+      "parentA": "GhostRabbit_Grass",
+      "parentB": "GhostRabbit_Grass",
+      "child": "GhostRabbit_Grass"
+    },
+    {
+      "parentA": "BlackPuppy",
+      "parentB": "IceCrocodile",
+      "child": "BlackPuppy_Ice"
+    },
+    {
+      "parentA": "BlackPuppy_Ice",
+      "parentB": "BlackPuppy_Ice",
+      "child": "BlackPuppy_Ice"
+    },
+    {
+      "parentA": "IceNarwhal",
+      "parentB": "WeaselDragon_Fire",
+      "child": "IceNarwhal_Fire"
+    },
+    {
+      "parentA": "IceNarwhal_Fire",
+      "parentB": "IceNarwhal_Fire",
+      "child": "IceNarwhal_Fire"
+    },
+    {
+      "parentA": "GoldenHorse",
+      "parentB": "Deer_Ground",
+      "child": "WhiteDeer"
+    },
+    {
+      "parentA": "WhiteDeer",
+      "parentB": "WhiteDeer",
+      "child": "WhiteDeer"
+    },
+    {
+      "parentA": "WhiteDeer",
+      "parentB": "AmaterasuWolf_Dark",
+      "child": "WhiteDeer_Dark"
+    },
+    {
+      "parentA": "WhiteDeer_Dark",
+      "parentB": "WhiteDeer_Dark",
+      "child": "WhiteDeer_Dark"
+    },
+    {
+      "parentA": "WingGolem",
+      "parentB": "RedArmorBird",
+      "child": "WingGolem_Fire"
+    },
+    {
+      "parentA": "WingGolem_Fire",
+      "parentB": "WingGolem_Fire",
+      "child": "WingGolem_Fire"
+    },
+    {
+      "parentA": "ElecSnail",
+      "parentB": "TentacleTurtle_Ground",
+      "child": "ElecSnail_Ground"
+    },
+    {
+      "parentA": "ElecSnail_Ground",
+      "parentB": "ElecSnail_Ground",
+      "child": "ElecSnail_Ground"
+    },
+    {
+      "parentA": "KingSunfish",
+      "parentB": "ElecLizard",
+      "child": "KingSunfish_Thunder"
+    },
+    {
+      "parentA": "KingSunfish_Thunder",
+      "parentB": "KingSunfish_Thunder",
+      "child": "KingSunfish_Thunder"
+    },
+    {
+      "parentA": "GhostDragon",
+      "parentB": "Suzaku",
+      "child": "GhostDragon_Fire"
+    },
+    {
+      "parentA": "GhostDragon_Fire",
+      "parentB": "GhostDragon_Fire",
+      "child": "GhostDragon_Fire"
+    },
+    {
+      "parentA": "ElecPanda",
+      "parentB": "ElecPanda",
+      "child": "ElecPanda"
+    },
+    {
+      "parentA": "LilyQueen",
+      "parentB": "LilyQueen",
+      "child": "LilyQueen"
+    },
+    {
+      "parentA": "LilyQueen",
+      "parentB": "DarkScorpion",
+      "child": "LilyQueen_Dark"
+    },
+    {
+      "parentA": "LilyQueen_Dark",
+      "parentB": "LilyQueen_Dark",
+      "child": "LilyQueen_Dark"
+    },
+    {
+      "parentA": "ThunderDragonMan",
+      "parentB": "ThunderDragonMan",
+      "child": "ThunderDragonMan"
+    },
+    {
+      "parentA": "Horus",
+      "parentB": "Horus",
+      "child": "Horus"
+    },
+    {
+      "parentA": "Horus",
+      "parentB": "Umihebi",
+      "child": "Horus_Water"
+    },
+    {
+      "parentA": "Horus_Water",
+      "parentB": "Horus_Water",
+      "child": "Horus_Water"
+    },
+    {
+      "parentA": "BlackGriffon",
+      "parentB": "BlackGriffon",
+      "child": "BlackGriffon"
+    },
+    {
+      "parentA": "MoonQueen",
+      "parentB": "MoonQueen",
+      "child": "MoonQueen"
+    },
+    {
+      "parentA": "SnowTigerBeastman",
+      "parentB": "SnowTigerBeastman",
+      "child": "SnowTigerBeastman"
+    },
+    {
+      "parentA": "BlueSkyDragon",
+      "parentB": "BlueSkyDragon",
+      "child": "BlueSkyDragon"
+    },
+    {
+      "parentA": "Mothman",
+      "parentB": "Mothman",
+      "child": "Mothman"
+    },
+    {
+      "parentA": "FlowerPrince",
+      "parentB": "FlowerPrince",
+      "child": "FlowerPrince"
+    },
+    {
+      "parentA": "NightLady",
+      "parentB": "NightLady",
+      "child": "NightLady"
+    },
+    {
+      "parentA": "NightLady",
+      "parentB": "NightLady_Dark",
+      "child": "NightLady"
+    },
+    {
+      "parentA": "NightLady_Dark",
+      "parentB": "NightLady_Dark",
+      "child": "NightLady_Dark"
+    },
+    {
+      "parentA": "DarkMechaDragon",
+      "parentB": "DarkMechaDragon",
+      "child": "DarkMechaDragon"
+    },
+    {
+      "parentA": "LegendDeer",
+      "parentB": "LegendDeer",
+      "child": "LegendDeer"
+    },
+    {
+      "parentA": "SaintCentaur",
+      "parentB": "SaintCentaur",
+      "child": "SaintCentaur"
+    },
+    {
+      "parentA": "BlackCentaur",
+      "parentB": "BlackCentaur",
+      "child": "BlackCentaur"
+    },
+    {
+      "parentA": "IceHorse",
+      "parentB": "IceHorse",
+      "child": "IceHorse"
+    },
+    {
+      "parentA": "IceHorse",
+      "parentB": "HadesBird",
+      "child": "IceHorse_Dark"
+    },
+    {
+      "parentA": "IceHorse_Dark",
+      "parentB": "IceHorse_Dark",
+      "child": "IceHorse_Dark"
+    },
+    {
+      "parentA": "PoseidonOrca",
+      "parentB": "PoseidonOrca",
+      "child": "PoseidonOrca"
+    },
+    {
+      "parentA": "JetDragon",
+      "parentB": "JetDragon",
+      "child": "JetDragon"
+    }
+  ],
+  "provenance": [
+    {
+      "kind": "har-fallback",
+      "sourceUrl": "https://data-palworld.tc-imba.com/",
+      "retrievedAt": "2026-07-21T06:15:37.005Z",
+      "note": "Normalized from a maintainer-supplied HAR and version-matched locale data."
+    }
+  ]
+}

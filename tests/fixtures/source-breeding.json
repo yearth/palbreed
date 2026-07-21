@@ -1,0 +1,49 @@
+{
+  "pals": [
+    {
+      "id": "PinkCat",
+      "zukanIndex": 2,
+      "zukanIndexSuffix": "",
+      "icon": "T_PinkCat_icon_normal",
+      "rank": 1460,
+      "dup": 146000,
+      "idx": 401,
+      "breedChild": true
+    },
+    {
+      "id": "CatMage",
+      "zukanIndex": 75,
+      "zukanIndexSuffix": "",
+      "icon": "T_CatMage_icon_normal",
+      "rank": 1300,
+      "dup": 130000,
+      "idx": 169,
+      "breedChild": true,
+      "legendary": true
+    },
+    {
+      "id": "FoxMage",
+      "zukanIndex": 76,
+      "zukanIndexSuffix": "",
+      "icon": "T_FoxMage_icon_normal",
+      "rank": 1280,
+      "dup": 128000,
+      "idx": 170,
+      "breedChild": true
+    }
+  ],
+  "combos": [
+    {
+      "a": "CatMage",
+      "b": "FoxMage",
+      "c": "FoxMage_Dark",
+      "ag": "M",
+      "bg": "F"
+    },
+    {
+      "a": "FoxMage",
+      "b": "PinkCat",
+      "c": "CatMage"
+    }
+  ]
+}

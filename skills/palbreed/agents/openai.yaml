@@ -1,0 +1,4 @@
+interface:
+  display_name: "Palbreed"
+  short_description: "通过离线 CLI 查询并解释帕鲁 A 到 Z 的最短配种路线"
+  default_prompt: "Use $palbreed to find and explain the shortest offline breeding path between two Pals."
