@@ -160,6 +160,58 @@ describe("breedOutcomes", () => {
     ]);
   });
 
+  it("reflects mutations made to the same snapshot between calls", () => {
+    const mutable: PalSnapshot = {
+      ...snapshot,
+      pals: [
+        pal("ParentA", 20, { breedChild: false }),
+        pal("ParentB", 40, { breedChild: false }),
+        pal("FirstChild", 30),
+        pal("SecondChild", 50),
+        pal("SpecialChild", 100, { breedChild: false }),
+      ],
+      specialCombinations: [],
+    };
+
+    expect(breedOutcomes("ParentA", "ParentB", mutable)).toEqual([{ childId: "FirstChild" }]);
+    mutable.pals[2]!.breedChild = false;
+    expect(breedOutcomes("ParentA", "ParentB", mutable)).toEqual([{ childId: "SecondChild" }]);
+    mutable.pals[2]!.breedChild = true;
+    mutable.pals[1]!.rank = 80;
+    expect(breedOutcomes("ParentA", "ParentB", mutable)).toEqual([{ childId: "SecondChild" }]);
+    mutable.specialCombinations.push({
+      parentA: "ParentA",
+      parentB: "ParentB",
+      child: "SpecialChild",
+    });
+    expect(breedOutcomes("ParentA", "ParentB", mutable)).toEqual([{ childId: "SpecialChild" }]);
+  });
+
+  it("keeps parent pairs distinct when IDs contain NUL characters", () => {
+    const collisionSnapshot: PalSnapshot = {
+      ...snapshot,
+      pals: [
+        pal("a", 10),
+        pal("b\u0000c", 20),
+        pal("a\u0000b", 30),
+        pal("c", 40),
+        pal("FirstSpecial", 50, { breedChild: false }),
+        pal("SecondSpecial", 60, { breedChild: false }),
+      ],
+      specialCombinations: [
+        { parentA: "a", parentB: "b\u0000c", child: "FirstSpecial" },
+        { parentA: "a\u0000b", parentB: "c", child: "SecondSpecial" },
+      ],
+    };
+
+    expect(breedOutcomes("a", "b\u0000c", collisionSnapshot)).toEqual([
+      { childId: "FirstSpecial" },
+    ]);
+    expect(breedOutcomes("a\u0000b", "c", collisionSnapshot)).toEqual([
+      { childId: "SecondSpecial" },
+    ]);
+  });
+
   it("maintains bundled-snapshot breeding invariants for all 299 by 299 input pairs", () => {
     const bundled = bundledSnapshot();
     expect(bundled.pals).toHaveLength(299);

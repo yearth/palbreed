@@ -80,9 +80,15 @@ export function breedOutcomes(
   }
 
   const targetRank = Math.floor((carrier.rank + partner.rank + 1) / 2);
-  const child = snapshot.pals
-    .filter((pal) => pal.breedChild)
-    .sort((left, right) => compareOrdinaryCandidates(left, right, targetRank))[0];
+  let child: PalRecord | undefined;
+  for (const candidate of snapshot.pals) {
+    if (
+      candidate.breedChild &&
+      (child === undefined || compareOrdinaryCandidates(candidate, child, targetRank) < 0)
+    ) {
+      child = candidate;
+    }
+  }
 
   return child === undefined ? [] : [{ childId: child.id }];
 }
