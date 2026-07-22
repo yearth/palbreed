@@ -2,7 +2,7 @@
   <img src="./assets/readme/hero.svg" width="100%" alt="Palbreed：离线查询帕鲁最短配种路线，并由 CLI 和 AI Skill 解释真实结果">
 </p>
 
-> **真实快照结果** · 捣蛋猫 → 阿努比斯：最短 **3 代**，共 **177** 条载体路线；默认给出最推荐的一条，需要时最多展示 10 条。
+> **真实快照结果** · 捣蛋猫 → 阿努比斯：最短 **3 代**，共 **170** 条载体路线；默认给出最推荐的一条，需要时最多展示 10 条。
 
 ## 从源码使用
 
@@ -88,7 +88,7 @@ palbreed path 捣蛋猫 阿努比斯 --limit 10 --json \
 当前内置快照的结果摘要：
 
 ```json
-{"ok":true,"shortestGenerations":3,"totalRoutes":"177","returnedRoutes":10,"truncated":true}
+{"ok":true,"shortestGenerations":3,"totalRoutes":"170","returnedRoutes":10,"truncated":true}
 ```
 
 `totalRoutes` 是避免整数溢出的精确十进制字符串。每条 `route` 包含稳定 ID 的 `carrierPath`、逐步 `steps`、`recommendedPartner`、全部 `partnerOptions`、适用时的性别字段和排序分数。

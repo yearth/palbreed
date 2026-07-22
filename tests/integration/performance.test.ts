@@ -22,7 +22,7 @@ describe("installed query performance budget", () => {
     }, snapshot);
     const elapsedMs = performance.now() - startedAt;
 
-    expect(result).toMatchObject({ generations: 3, totalRoutes: 177n, returnedRoutes: 10 });
+    expect(result).toMatchObject({ generations: 3, totalRoutes: 170n, returnedRoutes: 10 });
     expect(elapsedMs).toBeLessThan(2_000);
   });
 });

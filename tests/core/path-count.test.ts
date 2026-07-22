@@ -151,7 +151,7 @@ describe("buildShortestDag", () => {
 
     expect(buildShortestDag(graph, "PinkCat", "Anubis")).toMatchObject({
       generations: 3,
-      totalRoutes: 177n,
+      totalRoutes: 170n,
     });
   });
 });

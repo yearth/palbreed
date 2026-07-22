@@ -143,22 +143,24 @@ export function buildSnapshotFromSources(input: {
     gameVersion: input.version.gameVersion,
     dataVersion: input.version.version,
     generatedAt: input.generatedAt,
-    pals: input.breeding.pals.map((pal) => ({
-      id: pal.id,
-      names: {
-        zhCN: input.zhCN[pal.id] ?? pal.id,
-        enUS: input.enUS[pal.id] ?? pal.id,
-      },
-      aliases: [],
-      dexNo: pal.zukanIndex,
-      dexSuffix: pal.zukanIndexSuffix,
-      rank: pal.rank,
-      duplicatePriority: pal.dup,
-      tableIndex: pal.idx,
-      breedChild: pal.breedChild,
-      tags: pal.legendary === true ? ["legendary"] : [],
-      difficulty: 0,
-    })),
+    pals: input.breeding.pals
+      .filter((pal) => pal.id !== "WorldTreeDragon")
+      .map((pal) => ({
+        id: pal.id,
+        names: {
+          zhCN: input.zhCN[pal.id] ?? pal.id,
+          enUS: input.enUS[pal.id] ?? pal.id,
+        },
+        aliases: [],
+        dexNo: pal.zukanIndex,
+        dexSuffix: pal.zukanIndexSuffix,
+        rank: pal.rank,
+        duplicatePriority: pal.dup,
+        tableIndex: pal.idx,
+        breedChild: pal.breedChild,
+        tags: pal.legendary === true ? ["legendary"] : [],
+        difficulty: 0,
+      })),
     specialCombinations: input.breeding.combos.map(normalizeCombination),
     provenance: [
       {

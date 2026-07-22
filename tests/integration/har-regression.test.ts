@@ -29,7 +29,7 @@ describe("maintainer HAR regression", () => {
     );
 
     expect(result.generations).toBe(3);
-    expect(result.totalRoutes).toBe(177n);
+    expect(result.totalRoutes).toBe(170n);
     expect(result.routes).toHaveLength(10);
     expect(result.returnedRoutes).toBe(10);
     expect(result.truncated).toBe(true);
@@ -49,7 +49,7 @@ describe("maintainer HAR regression", () => {
       limit: Number(dag.totalRoutes),
     });
 
-    expect(complete.routes).toHaveLength(177);
+    expect(complete.routes).toHaveLength(170);
     expect(
       complete.routes.some(
         (route) => route.carrierPath.join("/") === "PinkCat/BlueDragon/LanternButler/Anubis",

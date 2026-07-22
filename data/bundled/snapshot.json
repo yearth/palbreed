@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "gameVersion": "1.0.1.100619",
   "dataVersion": "80820384ae9c",
-  "generatedAt": "2026-07-21T06:15:37.005Z",
+  "generatedAt": "2026-07-22T02:35:19.140Z",
   "pals": [
     {
       "id": "SheepBall",
@@ -4651,24 +4651,6 @@
       "difficulty": 0
     },
     {
-      "id": "WorldTreeDragon",
-      "names": {
-        "zhCN": "枯星龙",
-        "enUS": "Astralym"
-      },
-      "aliases": [],
-      "dexNo": 204,
-      "dexSuffix": "",
-      "rank": 10,
-      "duplicatePriority": 1000,
-      "tableIndex": 724,
-      "breedChild": false,
-      "tags": [
-        "legendary"
-      ],
-      "difficulty": 0
-    },
-    {
       "id": "YakushimaMonster001",
       "names": {
         "zhCN": "绿史莱姆",
@@ -6127,7 +6109,7 @@
     {
       "kind": "har-fallback",
       "sourceUrl": "https://data-palworld.tc-imba.com/",
-      "retrievedAt": "2026-07-21T06:15:37.005Z",
+      "retrievedAt": "2026-07-22T02:35:19.140Z",
       "note": "Normalized from a maintainer-supplied HAR and version-matched locale data."
     }
   ]

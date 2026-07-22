@@ -34,7 +34,7 @@
 
 每个 partner 含 `id` 和 `names`。特殊配方需要性别时才会额外出现 `carrierGender`、`partnerGender`，值为 `male` 或 `female`；字段缺失表示 CLI 没有给出性别限制，不能自行补充。
 
-来自 bundled snapshot 的真实命令 `palbreed path PinkCat Anubis --limit 1 --json` 会返回 `shortestGenerations: 3`、`totalRoutes: "177"`、`returnedRoutes: 1`、`truncated: true`。完整对象还包含上述版本、来源、路线、步骤与警告字段；示例数值由契约测试直接运行同一 fixture 校验。
+来自 bundled snapshot 的真实命令 `palbreed path PinkCat Anubis --limit 1 --json` 会返回 `shortestGenerations: 3`、`totalRoutes: "170"`、`returnedRoutes: 1`、`truncated: true`。完整对象还包含上述版本、来源、路线、步骤与警告字段；示例数值由契约测试直接运行同一 fixture 校验。
 
 ## 错误结果
 

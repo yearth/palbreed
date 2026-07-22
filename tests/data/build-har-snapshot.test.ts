@@ -199,6 +199,37 @@ describe("buildSnapshotFromSources", () => {
     ]);
     expect(snapshot.pals.every((pal) => !("icon" in pal))).toBe(true);
   });
+
+  it("excludes the unobtainable WorldTreeDragon from CLI snapshot data", () => {
+    const breeding = readJsonFixture("source-breeding.json") as {
+      pals: Array<Record<string, unknown>>;
+      combos: unknown[];
+    };
+    const snapshot = buildSnapshotFromSources({
+      version: readJsonFixture("source-version.json") as never,
+      breeding: {
+        ...breeding,
+        pals: [
+          ...breeding.pals,
+          {
+            id: "WorldTreeDragon",
+            zukanIndex: 204,
+            zukanIndexSuffix: "",
+            rank: 10,
+            dup: 1000,
+            idx: 724,
+            breedChild: false,
+            legendary: true,
+          },
+        ],
+      } as never,
+      zhCN: { WorldTreeDragon: "枯星龙" },
+      enUS: { WorldTreeDragon: "Astralym" },
+      generatedAt: "2026-07-21T00:00:00.000Z",
+    });
+
+    expect(snapshot.pals.some((pal) => pal.id === "WorldTreeDragon")).toBe(false);
+  });
 });
 
 describe("extractSourcesFromHar", () => {

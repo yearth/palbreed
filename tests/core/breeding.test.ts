@@ -212,9 +212,9 @@ describe("breedOutcomes", () => {
     ]);
   });
 
-  it("maintains bundled-snapshot breeding invariants for all 299 by 299 input pairs", () => {
+  it("maintains bundled-snapshot breeding invariants for all 298 by 298 input pairs", () => {
     const bundled = bundledSnapshot();
-    expect(bundled.pals).toHaveLength(299);
+    expect(bundled.pals).toHaveLength(298);
     const ids = new Set(bundled.pals.map((pal) => pal.id));
 
     for (const carrier of bundled.pals) {
